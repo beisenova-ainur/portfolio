@@ -1,0 +1,100 @@
+/* @font-face и классы типографической шкалы.
+   Литералы — из Figma (Portfolio/*). Два кегля: 18 и 16. */
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("../assets/fonts/GeistMono[wght].woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("../assets/fonts/GeistMono-Italic[wght].woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* H1 · 18 */
+.text-h1 {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.text-h1-regular {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* H2 · 16 */
+.text-h2 {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.text-h2-bold {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* Body · 16 / 145% */
+.text-body {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+.text-body-medium {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.text-body-bold {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+/* Caption · 16 / 140% */
+.text-caption {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.text-caption-medium {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.text-caption-bold {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* Link · 16 / Bold */
+.text-link {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}

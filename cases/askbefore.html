@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AskBefore — Ainur Beisenova</title>
+    <link rel="icon" href="../assets/favicon.ico" sizes="any" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="../assets/icon-512.png" type="image/png" sizes="512x512" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="../css/tokens.css" />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/typography.css" />
+    <link rel="stylesheet" href="../css/main.css" />
+    <script src="../js/main.js" defer></script>
+  </head>
+  <body class="page">
+    <header class="header header--case" id="top">
+      <a class="header__logo" href="../index.html" aria-label="Ainur Beisenova — home">
+        <img src="../assets/images/logo-leaf.svg" alt="" width="40" height="40" />
+      </a>
+      <a class="text-caption header__back" href="../index.html#work">← All work</a>
+      <nav class="header__nav" aria-label="Contacts">
+        <!-- TODO: реальные ссылки на Telegram, CV, LinkedIn -->
+        <a class="text-caption header__link" href="#">Telegram ↗</a>
+        <a class="text-caption header__link" href="#">CV ↗</a>
+        <a class="text-caption header__link" href="#">LinkedIn ↗</a>
+      </nav>
+      <p class="text-caption header__lang">En / It</p>
+    </header>
+
+    <main class="case">
+      <aside class="case__aside">
+        <h1 class="case__title">
+          <span class="text-h1-regular case__number">(01.3)</span>
+          <span class="text-h1">AskBefore</span>
+        </h1>
+        <p class="text-h1-regular case__subtitle">Mobile app · Berlin MedTech startup</p>
+
+        <nav class="toc" aria-label="On this page" data-toc>
+          <p class="text-caption-bold toc__title">On this page</p>
+          <ol class="toc__list">
+            <li><a class="text-body toc__link" href="#step-01">01  A scenario that didn’t exist</a></li>
+            <li><a class="text-body toc__link" href="#step-02">02  People got lost</a></li>
+            <li><a class="text-body toc__link" href="#step-03">03  Design sprint</a></li>
+            <li><a class="text-body toc__link" href="#step-04">04  Folder first</a></li>
+            <li><a class="text-body toc__link" href="#step-05">05  The exchange lives in the phone</a></li>
+            <li><a class="text-body toc__link" href="#step-06">06  Flow → ClickUp</a></li>
+            <li><a class="text-body toc__link" href="#step-07">07  Specs together</a></li>
+            <li><a class="text-body toc__link" href="#step-08">08  I assembled the screens</a></li>
+            <li><a class="text-body toc__link" href="#step-09">09  Screens and states</a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <div class="case__content">
+        <p class="text-h1 case__lead">A Berlin MedTech startup with two products: a map of clinics where you can get tested for STIs, and a private exchange of test results between partners. I design the mobile app.</p>
+
+        <!-- 01 -->
+        <section class="step" id="step-01" data-toc-section>
+          <div class="step__intro">
+            <p class="text-caption step__counter">01 / 09</p>
+            <h2 class="text-body-medium step__title">A scenario that didn’t exist</h2>
+            <p class="text-caption-medium step__keywords">Keywords: no pattern · no analogs · web version</p>
+          </div>
+          <figure class="figure figure--small">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ Web · home ]</p>
+              <img class="figure__inset" src="../assets/images/cases/askbefore/web-home.png" alt="Web · home" width="243" height="143" loading="lazy" />
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body figure__title"><strong class="text-body-medium">01.1</strong> · Web · home</p>
+              <p class="text-body figure__text">The first entry point to the exchange.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--medium">
+            <img class="figure__image" src="../assets/images/cases/askbefore/web-exchange-flow.png" alt="Web · exchange flow" width="534" height="420" loading="lazy" />
+            <figcaption class="figure__caption">
+              <p class="text-body figure__title"><strong class="text-body-medium">01.2</strong> · Web · exchange flow</p>
+              <p class="text-body figure__text">How sharing results looked in the browser.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--wide">
+            <img class="figure__image" src="../assets/images/cases/askbefore/web-version-overview.png" alt="Web version overview" width="1012" height="620" loading="lazy" />
+            <figcaption class="figure__caption">
+              <p class="text-body figure__title"><strong class="text-body-medium">01.3</strong> · Web version overview</p>
+              <p class="text-body figure__text">[What felt wrong in the web flow.]</p>
+            </figcaption>
+          </figure>
+        </section>
+
+        <!-- 02 -->
+        <section class="step" id="step-02" data-toc-section>
+          <div class="step__intro">
+            <p class="text-caption step__counter">02 / 09</p>
+            <h2 class="text-body-medium step__title">People didn’t understand where they were</h2>
+            <p class="text-body step__text">After user calls we saw people <strong class="text-body-medium">get lost</strong> right after sign-up and <strong class="text-body-medium">not trust the passphrase</strong>. We mapped what sender and recipient feel at each step — and realised <strong class="text-body-medium">we needed a sprint</strong>.</p>
+            <p class="text-caption-medium step__keywords">Keywords: user calls · emotional journey · passphrase</p>
+          </div>
+          <figure class="figure figure--small">
+            <img class="figure__image" src="../assets/images/cases/askbefore/user-feedback.png" alt="User feedback" width="260" height="320" loading="lazy" />
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">02.1 · User feedback</p>
+              <p class="text-body figure__text">Lost right after sign-up; didn’t understand the <strong class="text-body-medium">passphrase</strong>; thought it must be one word, like for a bank card.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--medium">
+            <img class="figure__image" src="../assets/images/cases/askbefore/sender-flow.png" alt="Sender flow · emotional experience" width="534" height="420" loading="lazy" />
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">02.2 · Sender flow</p>
+              <p class="text-body figure__text">Creating an <strong class="text-body-medium">exchange page</strong> — what the sender feels at each step.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--wide">
+            <img class="figure__image" src="../assets/images/cases/askbefore/recipient-flow.png" alt="Recipient flow · emotional experience" width="1004" height="620" loading="lazy" />
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">02.3 · Recipient flow</p>
+              <p class="text-body figure__text">From the first meeting with the product to the answer — where it feels <strong class="text-body-medium">awkward</strong> or <strong class="text-body-medium">scary</strong>.</p>
+            </figcaption>
+          </figure>
+        </section>
+
+        <!-- 03 -->
+        <section class="step" id="step-03" data-toc-section>
+          <div class="step__intro">
+            <p class="text-caption step__counter">03 / 09</p>
+            <h2 class="text-body-medium step__title">We started with a design sprint</h2>
+            <p class="text-body step__text">Together with the team we <strong class="text-body-medium">collected analogs</strong>, scored the interface against <strong class="text-body-medium">7 principles</strong> and turned problems into <strong class="text-body-medium">How Might We</strong> questions. Then each of us voted with 3 dots.</p>
+            <p class="text-caption-medium step__keywords">Keywords: design sprint · analogs · 7 principles · HMW · dot voting</p>
+          </div>
+          <figure class="figure figure--small">
+            <img class="figure__image" src="../assets/images/cases/askbefore/guiding-principles.png" alt="Guiding principles" width="276" height="320" loading="lazy" />
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">03.1 · Guiding principles</p>
+              <p class="text-body figure__text">7 principles scored 1–5: <strong class="text-body-medium">Simple</strong>, <strong class="text-body-medium">Obvious</strong>, <strong class="text-body-medium">Intuitive</strong>, <strong class="text-body-medium">Calm</strong>, <strong class="text-body-medium">Easy</strong>, <strong class="text-body-medium">Flexible</strong>, <strong class="text-body-medium">Human</strong>.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--medium">
+            <img class="figure__image" src="../assets/images/cases/askbefore/brainstorm.png" alt="Brainstorm “What can I do here…”" width="534" height="423" loading="lazy" />
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">03.2 · Brainstorm</p>
+              <p class="text-body figure__text">“What can I do here so that it feels…” — ideas for every principle, next to real <strong class="text-body-medium">user feedback</strong>.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--wide">
+            <img class="figure__image" src="../assets/images/cases/askbefore/hmw-voting.png" alt="HMW → Voting → Taken into work" width="1004" height="620" loading="lazy" />
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">03.3 · How Might We → Voting → Taken into work</p>
+              <p class="text-body figure__text">Problems became “<strong class="text-body-medium">How might we</strong>…” questions; each of us had <strong class="text-body-medium">3 dots</strong> to vote, and the top ones went <strong class="text-body-medium">into work</strong>.</p>
+            </figcaption>
+          </figure>
+        </section>
+
+        <!-- 04 -->
+        <section class="step" id="step-04" data-toc-section>
+          <div class="step__intro">
+            <p class="text-caption step__counter">04 / 09</p>
+            <h2 class="text-body-medium step__title">Folder first, results later</h2>
+            <p class="text-body step__text">Ksenia started the flow, and we refined it together. We made it <strong class="text-body-medium">shorter</strong>: the sender saves a folder and sends an invitation <strong class="text-body-medium">without results</strong> — the partner may still decline. Results go only <strong class="text-body-medium">when the partner sends theirs</strong>.</p>
+            <p class="text-caption-medium step__keywords">Keywords: shorter flow · mutual exchange · consent</p>
+          </div>
+          <figure class="figure figure--small">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ QR phone-to-phone ]</p>
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">04.1 · Old path</p>
+              <p class="text-body figure__text">Every step had to happen before the partner even answered.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--medium">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ Web → mobile ]</p>
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">04.2 · New path</p>
+              <p class="text-body figure__text">Save a folder, send an invitation without results.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--wide">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ Mobile flow map ]</p>
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">04.3 · Mutual exchange</p>
+              <p class="text-body figure__text">Results open only when both sides have shared.</p>
+            </figcaption>
+          </figure>
+        </section>
+
+        <!-- 05 -->
+        <section class="step" id="step-05" data-toc-section>
+          <div class="step__intro">
+            <p class="text-caption step__counter">05 / 09</p>
+            <h2 class="text-body-medium step__title">The exchange lives in the phone</h2>
+            <p class="text-body step__text">People exchange results in person, so the web wasn’t needed. From the start the idea was a <strong class="text-body-medium">mobile app</strong>: partners meet and <strong class="text-body-medium">scan a QR code</strong> — no links in chats. This was the <strong class="text-body-medium">hardest part</strong>: there was nothing to copy.</p>
+            <p class="text-caption-medium step__keywords">Keywords: mobile app · QR in person · screenshot protection</p>
+          </div>
+          <figure class="figure figure--small">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ QR phone-to-phone ]</p>
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">05.1 · QR phone-to-phone</p>
+              <p class="text-body figure__text">Partners meet and scan a QR — no links in chats.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--medium">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ Web → mobile ]</p>
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">05.2 · Web → mobile</p>
+              <p class="text-body figure__text">The web flow next to the new mobile flow.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--wide">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ Mobile flow map ]</p>
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">05.3 · Mobile flow map</p>
+              <p class="text-body figure__text">Protection from screenshots and documents that stay on your own device.</p>
+            </figcaption>
+          </figure>
+        </section>
+
+        <!-- 06 -->
+        <section class="step" id="step-06" data-toc-section>
+          <div class="step__intro">
+            <p class="text-caption step__counter">06 / 09</p>
+            <h2 class="text-body-medium step__title">Flow → tasks in ClickUp</h2>
+            <p class="text-body step__text">Ksenia moved the flow into <strong class="text-body-medium">ClickUp tasks</strong> and connected ClickUp to Figma through <strong class="text-body-medium">MCP</strong> — every task got its own section.</p>
+            <p class="text-caption-medium step__keywords">Keywords: ClickUp · MCP · task ↔ section</p>
+          </div>
+          <figure class="figure figure--small">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ ClickUp task ]</p>
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">06.1 · ClickUp task</p>
+              <p class="text-body figure__text">A task with its link to the Figma section.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--medium">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ Task ↔ Figma section ]</p>
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">06.2 · Task ↔ Figma section</p>
+              <p class="text-body figure__text">Every task has a section, every section links back.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--wide">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ ClickUp board ]</p>
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">06.3 · ClickUp board</p>
+              <p class="text-body figure__text">“Ready for dev” → “Completed” — status lives in ClickUp.</p>
+            </figcaption>
+          </figure>
+        </section>
+
+        <!-- 07 -->
+        <section class="step" id="step-07" data-toc-section>
+          <div class="step__intro">
+            <p class="text-caption step__counter">07 / 09</p>
+            <h2 class="text-body-medium step__title">We checked every spec together</h2>
+            <p class="text-body step__text">Each task got a <strong class="text-body-medium">technical spec</strong>: screens, business rules, flows, notifications. We went through every spec <strong class="text-body-medium">together</strong> before design.</p>
+            <p class="text-caption-medium step__keywords">Keywords: technical spec · requirement IDs · business rules</p>
+          </div>
+          <figure class="figure figure--small">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ Requirement IDs ]</p>
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">07.1 · Requirement IDs</p>
+              <p class="text-body figure__text">EX-SCR, EX-BR, EX-FL, NT, ONB.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--medium">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ Task note in Figma ]</p>
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">07.2 · Task note in Figma</p>
+              <p class="text-body figure__text">Requirements and “what to do in design” next to the screens.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--wide">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ Spec document ]</p>
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">07.3 · Spec document</p>
+              <p class="text-body figure__text">Screens, business rules, flows, notifications and onboarding in one place.</p>
+            </figcaption>
+          </figure>
+        </section>
+
+        <!-- 08 -->
+        <section class="step" id="step-08" data-toc-section>
+          <div class="step__intro">
+            <p class="text-caption step__counter">08 / 09</p>
+            <h2 class="text-body-medium step__title">I assembled the screens</h2>
+            <p class="text-body step__text">Ksenia laid out all tasks as sections in Figma. <strong class="text-body-medium">I assembled the screens</strong> inside them — one task, one section.</p>
+            <p class="text-caption-medium step__keywords">Who did what: together — sprint, flow, specs · Ksenia — first flow, ClickUp, task layout · me — screens</p>
+          </div>
+          <figure class="figure figure--small">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ Pages by task ]</p>
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">08.1 · Pages by task</p>
+              <p class="text-body figure__text">37 tasks, grouped into pages.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--medium">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ Section with screens ]</p>
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">08.2 · Section with screens</p>
+              <p class="text-body figure__text">Screen IDs in frame names: “EX-SCR-15 · Upload”.</p>
+            </figcaption>
+          </figure>
+          <figure class="figure figure--wide">
+            <div class="figure__media figure__media--placeholder">
+              <p class="text-caption figure__placeholder">[ Whole file overview ]</p>
+            </div>
+            <figcaption class="figure__caption">
+              <p class="text-body-medium figure__title">08.3 · Whole file overview</p>
+              <p class="text-body figure__text">115 icons, 60+ components; old variants kept in the archive.</p>
+            </figcaption>
+          </figure>
+        </section>
+
+        <!-- 09 -->
+        <section class="step" id="step-09" data-toc-section>
+          <div class="step__intro">
+            <p class="text-caption step__counter">09 / 09</p>
+            <h2 class="text-body-medium step__title">Screens and states</h2>
+            <p class="text-body step__text">Not every screen — the main states, from consent to the aggregator.</p>
+          </div>
+          <ul class="screens">
+            <li class="figure figure--screen">
+              <div class="figure__media figure__media--placeholder"><p class="text-caption figure__placeholder">[ Explicit consent ]<br />node 91:3857</p></div>
+              <p class="text-body-medium figure__title">09.1 · Explicit consent</p>
+            </li>
+            <li class="figure figure--screen">
+              <div class="figure__media figure__media--placeholder"><p class="text-caption figure__placeholder">[ Create key ]<br />node 94:5637</p></div>
+              <p class="text-body-medium figure__title">09.2 · Create key</p>
+            </li>
+            <li class="figure figure--screen">
+              <div class="figure__media figure__media--placeholder"><p class="text-caption figure__placeholder">[ Show QR code ]<br />node 94:6898</p></div>
+              <p class="text-body-medium figure__title">09.3 · Show QR code</p>
+            </li>
+            <li class="figure figure--screen">
+              <div class="figure__media figure__media--placeholder"><p class="text-caption figure__placeholder">[ Home · folders ]<br />node 94:7855</p></div>
+              <p class="text-body-medium figure__title">09.4 · Home · folders</p>
+            </li>
+            <li class="figure figure--screen">
+              <div class="figure__media figure__media--placeholder"><p class="text-caption figure__placeholder">[ What tests ]<br />node 110:7650</p></div>
+              <p class="text-body-medium figure__title">09.5 · What tests</p>
+            </li>
+            <li class="figure figure--screen">
+              <div class="figure__media figure__media--placeholder"><p class="text-caption figure__placeholder">[ Upload results ]<br />node 110:8563</p></div>
+              <p class="text-body-medium figure__title">09.6 · Upload results</p>
+            </li>
+            <li class="figure figure--screen">
+              <div class="figure__media figure__media--placeholder"><p class="text-caption figure__placeholder">[ File too large ]<br />node 111:10305</p></div>
+              <p class="text-body-medium figure__title">09.7 · File too large</p>
+            </li>
+            <li class="figure figure--screen">
+              <div class="figure__media figure__media--placeholder"><p class="text-caption figure__placeholder">[ Partner’s results ]<br />node 111:11451</p></div>
+              <p class="text-body-medium figure__title">09.8 · Partner’s results</p>
+            </li>
+            <li class="figure figure--screen">
+              <div class="figure__media figure__media--placeholder"><p class="text-caption figure__placeholder">[ Screenshot protection ]<br />node 153:549</p></div>
+              <p class="text-body-medium figure__title">09.9 · Screenshot protection</p>
+            </li>
+            <li class="figure figure--screen">
+              <div class="figure__media figure__media--placeholder"><p class="text-caption figure__placeholder">[ Map of Europe ]<br />node 179:23931</p></div>
+              <p class="text-body-medium figure__title">09.10 · Map of Europe</p>
+            </li>
+            <li class="figure figure--screen">
+              <div class="figure__media figure__media--placeholder"><p class="text-caption figure__placeholder">[ Choose a package ]<br />node 165:24864</p></div>
+              <p class="text-body-medium figure__title">09.11 · Choose a package</p>
+            </li>
+            <li class="figure figure--screen">
+              <div class="figure__media figure__media--placeholder"><p class="text-caption figure__placeholder">[ Cart ]<br />node 169:15346</p></div>
+              <p class="text-body-medium figure__title">09.12 · Cart</p>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <nav class="next-case" aria-label="Next case">
+        <p class="text-caption next-case__label">Next case</p>
+        <p class="text-h1 next-case__title">(01.1) TAVO</p>
+        <a class="text-link next-case__link" href="tavo.html">View case →</a>
+      </nav>
+    </main>
+
+    <footer class="footer">
+      <p class="text-caption footer__copy">© 2026 Ainur Beisenova</p>
+      <a class="text-caption footer__top" href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>

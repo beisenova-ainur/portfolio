@@ -1,0 +1,39 @@
+/* Только :root с переменными, без правил. Значения — из DESIGN.md. */
+
+:root {
+  /* Цвета */
+  --color-bg: #edede9;
+  --color-text: #151515;
+  --color-muted: #8a8a85;
+  --color-rule: #151515;
+  --color-rule-soft: #c8c8c3;
+  --color-placeholder: #d9d9d6;
+  --color-media-dark: #2a2a28;
+  --color-accent: #f0643c;
+
+  /* Гарнитура */
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+
+  /* Ритм (8-pt) */
+  --space-1: 8px;   /* лейбл → значение */
+  --space-2: 16px;  /* поля, гаттеры */
+  --space-3: 24px;  /* между элементами */
+  --space-4: 32px;  /* линейка секции → заголовок */
+  --space-6: 48px;  /* заголовок → контент */
+  --space-12: 96px; /* между блоками */
+
+  /* Сетка */
+  --grid-columns: 5;
+  --grid-margin: var(--space-2);
+  --grid-gutter: var(--space-2);
+
+  /* Сетка кейса: левая колонка + три колонки контента (388 / 178 / 260 / 534 при 1440) */
+  --case-columns: minmax(0, 388fr) minmax(0, 178fr) minmax(0, 260fr) minmax(0, 534fr);
+
+  /* Линейки */
+  --rule-width: 1px;
+  --toc-marker-width: 3px;
+
+  /* Шапка */
+  --header-height: 88px;
+}
