@@ -1090,10 +1090,12 @@
   margin-top: var(--space-1);
 }
 
+/* «View case →» — по правому краю, на одной строке с названием кейса */
 .next-case__link {
   grid-column: 2;
-  grid-row: 1;
-  justify-self: start;
+  grid-row: 2;
+  justify-self: end;
+  margin-top: var(--space-1);
   color: var(--color-accent-active);
 }
 
@@ -1124,7 +1126,7 @@
 
 .footer--case .footer__top {
   grid-column: 3;
-  justify-self: start;
+  justify-self: end;
 }
 
 /* ---------- mobile ---------- */
@@ -1239,6 +1241,7 @@
   .footer--case .footer__copy,
   .footer--case .footer__top {
     grid-column: 1 / -1;
+    justify-self: start;
   }
 
   .principles {
