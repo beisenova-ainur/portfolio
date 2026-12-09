@@ -1,5 +1,5 @@
 /* @font-face и классы типографической шкалы.
-   Литералы — из Figma (Portfolio/*). Два кегля: 18 и 16. */
+   Литералы — из Figma (Portfolio/*). Основные кегли: 18 и 16; мелкая шкала — только для окна «The mark». */
 
 @font-face {
   font-family: "Geist Mono";
@@ -89,6 +89,59 @@
   font-size: 16px;
   font-weight: 700;
   line-height: 1.4;
+}
+
+/* Мелкая шкала окна «The mark» (Figma: 24 / 13 / 12 / 11) */
+.text-title {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.text-small {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+.text-label-small {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.text-micro {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+/* Шкала страницы кейса (Figma: Display 24 / Stat 40 / Label 12) */
+.text-display {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.text-stat {
+  font-family: var(--font-mono);
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.text-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
 }
 
 /* Link · 16 / Bold */

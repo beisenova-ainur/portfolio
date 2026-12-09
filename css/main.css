@@ -9,7 +9,6 @@
 }
 
 /* Блоки на 5-колоночной сетке главной */
-.header,
 .intro,
 .case-item,
 .section,
@@ -22,61 +21,257 @@
 
 /* ---------- header ---------- */
 
+/* Шапка закреплена сверху. Линейка снизу — в пределах полей страницы, как у секций. */
 .header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
   align-items: center;
+  gap: var(--space-2);
   min-height: var(--header-height);
-  padding-block: var(--space-3);
-  border-bottom: var(--rule-width) solid var(--color-rule);
+  padding-inline: var(--grid-margin);
+  background:
+    linear-gradient(var(--color-rule-soft), var(--color-rule-soft)) center bottom / calc(100% - 2 * var(--grid-margin)) var(--rule-width) no-repeat,
+    var(--color-bg);
 }
 
-.header__logo {
-  grid-column: 1;
-  grid-row: 1;
-  justify-self: start;
+/* Якоря не прячутся под шапкой */
+[id] {
+  scroll-margin-top: var(--header-height);
+}
+
+.header__brand {
+  display: flex;
+  margin-right: auto;
 }
 
 .header__nav {
   display: flex;
-  gap: 78px;
-  grid-column: 4 / 6;
-  grid-row: 1;
+  align-items: center;
+  gap: 6px;
+}
+
+.header__item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: var(--space-1) 12px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--color-text);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.header__item:hover,
+.dropdown.is-open > .header__item {
+  background: var(--color-control);
 }
 
 .header__lang {
-  grid-column: 5;
-  grid-row: 1;
-  justify-self: end;
+  margin-left: 14px;
+  color: var(--color-muted);
 }
 
-.header__back {
-  grid-column: 2;
-  grid-row: 1;
-  justify-self: start;
-}
-
-.header__link:hover,
-.header__back:hover {
-  text-decoration: underline;
-}
-
-.header__logo:focus-visible,
-.header__link:focus-visible,
-.header__back:focus-visible {
+.header__brand:focus-visible,
+.header__item:focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 2px;
 }
 
-/* Шапка кейса живёт на сетке кейса */
-.header--case {
-  grid-template-columns: var(--case-columns);
+@media (prefers-reduced-motion: no-preference) {
+  .header__item {
+    transition: background-color 0.25s ease;
+  }
 }
 
-.header--case .header__nav {
-  grid-column: 4;
+/* ---------- dropdown: выпадающие панели шапки ---------- */
+
+.dropdown {
+  position: relative;
+  perspective: 900px;
 }
 
-.header--case .header__lang {
-  grid-column: 4;
+.dropdown__chevron {
+  transition: rotate 0.35s ease;
+}
+
+.dropdown.is-open .dropdown__chevron {
+  rotate: 180deg;
+}
+
+/* Панель «вплывает» с лёгким наклоном. Открыта по наведению (CSS, работает без JS),
+   по фокусу с клавиатуры и по клику (класс is-open ставит JS). */
+.dropdown__panel {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  padding: var(--space-1);
+  border-radius: 4px;
+  background: var(--color-surface);
+  box-shadow: var(--shadow-panel);
+  transform-origin: top center;
+  transform: rotateX(-10deg) translateY(-8px) scale(0.98);
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* Мост через зазор 12px, чтобы панель не закрывалась по пути курсора */
+.dropdown__panel::before {
+  content: "";
+  position: absolute;
+  inset: -12px 0 100%;
+}
+
+.dropdown:hover > .dropdown__panel,
+.dropdown:has(:focus-visible) > .dropdown__panel,
+.dropdown.is-open > .dropdown__panel {
+  transform: none;
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dropdown__panel {
+    transition:
+      transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+      opacity 0.25s ease,
+      visibility 0.25s;
+  }
+}
+
+/* Projects */
+.dropdown__panel--projects {
+  display: grid;
+  gap: 4px;
+  width: 600px;
+}
+
+.dropdown__project {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: var(--space-1);
+  border-radius: 2px;
+}
+
+.dropdown__thumb {
+  display: block;
+  width: 120px;
+  height: 74px;
+  object-fit: cover;
+  filter: grayscale(1);
+}
+
+/* Светлое видео в покое затемняется так же, как обложка на главной */
+.dropdown__thumb--dim {
+  filter: grayscale(1) brightness(0.724) contrast(2.23);
+}
+
+.dropdown__info {
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdown__note,
+.dropdown__year {
+  color: var(--color-muted);
+}
+
+.dropdown__go {
+  color: var(--color-accent);
+  opacity: 0;
+}
+
+.dropdown__project:hover,
+.dropdown__contact:hover {
+  background: var(--color-surface-hover);
+}
+
+.dropdown__project:hover .dropdown__thumb {
+  filter: none;
+}
+
+.dropdown__project:hover .dropdown__go {
+  opacity: 1;
+}
+
+/* Contact */
+.dropdown__panel--contact {
+  display: grid;
+  gap: 2px;
+  width: 260px;
+}
+
+.dropdown__contact {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 2px;
+}
+
+.dropdown__icon {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+}
+
+.dropdown__hint {
+  color: var(--color-muted);
+}
+
+.dropdown__project:focus-visible,
+.dropdown__contact:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: -2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dropdown__project,
+  .dropdown__contact {
+    transition: background-color 0.25s ease;
+  }
+
+  .dropdown__thumb {
+    transition: filter 0.5s ease;
+  }
+
+  .dropdown__go {
+    transition: opacity 0.3s ease;
+  }
+}
+
+/* Подсказка «Email copied» */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  z-index: 20;
+  padding: 10px var(--space-2);
+  border-radius: 999px;
+  background: var(--color-text);
+  color: var(--color-bg);
+  translate: -50% 20px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.toast.is-visible {
+  translate: -50% 0;
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .toast {
+    transition: translate 0.35s ease, opacity 0.35s ease, visibility 0.35s;
+  }
 }
 
 /* ---------- intro ---------- */
@@ -182,10 +377,65 @@
   color: var(--color-muted);
 }
 
+.case-item__cover--video {
+  padding: 0;
+}
+
+.case-item__video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1);
+}
+
+/* В покое фон светлого видео приводится к тёмно-серому, как у Courier,
+   а белое остаётся белым: brightness + contrast растягивают тона от фона к белому. */
+.case-item__video--dim {
+  filter: grayscale(1) brightness(0.724) contrast(2.23);
+}
+
+.case-item__video:hover {
+  filter: none;
+}
+
+/* Тёмное видео: в покое фон поднимается до тёмно-серого слоем с режимом lighten
+   (тёмные пиксели становятся серыми, светлые не меняются), а прямоугольник экрана
+   вырезан из слоя и остаётся тёмным. Координаты выреза — экран на кадре покоя
+   Memorisely (#t=0.2): x 680–1620, y 213–826 из 1676 × 1040. */
+.case-item__cover--lift {
+  position: relative;
+  isolation: isolate;
+}
+
+.case-item__cover--lift::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--color-cover-rest);
+  mix-blend-mode: lighten;
+  clip-path: polygon(
+    evenodd,
+    0 0, 100% 0, 100% 100%, 0 100%, 0 0,
+    40.6% 20.5%, 96.7% 20.5%, 96.7% 79.4%, 40.6% 79.4%, 40.6% 20.5%
+  );
+  pointer-events: none;
+}
+
+.case-item__cover--lift:hover::after {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .case-item__video,
+  .case-item__cover--lift::after {
+    transition: filter 0.3s ease, opacity 0.3s ease;
+  }
+}
+
 .case-item__aside {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   grid-column: 4 / 6;
   grid-row: 3;
   margin-top: var(--space-1);
@@ -207,8 +457,10 @@
   color: var(--color-muted);
 }
 
+/* Описание и «View case» прижаты к низу обложки, таблица — к верху */
 .case-item__summary {
-  margin-top: var(--space-3);
+  margin-top: auto;
+  padding-top: var(--space-3);
 }
 
 .case-item__link {
@@ -302,6 +554,11 @@
   margin-top: var(--space-3);
 }
 
+/* Длинный адрес без пробелов переносится, а не распирает колонку. */
+.about__mail {
+  overflow-wrap: anywhere;
+}
+
 .about__mail:hover {
   text-decoration: underline;
 }
@@ -381,9 +638,158 @@
   grid-column: 5;
 }
 
-.quotes__symbol {
+/* Лист и кнопка «+» под ним по центру */
+.quotes__mark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
   grid-column: 4;
   grid-row: 1;
+  justify-self: start;
+}
+
+/* ---------- mark-toggle: круглая кнопка с плюсом ---------- */
+
+.mark-toggle {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 36px;
+  padding: 0;
+  border: 0.5px solid var(--color-rule);
+  border-radius: var(--space-3);
+  background: var(--color-control);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.mark-toggle--close {
+  border: 0;
+  background: var(--color-surface);
+}
+
+/* Плюс из двух линий 14 × 1.4 */
+.mark-toggle__icon {
+  position: relative;
+  width: 14px;
+  height: 14px;
+}
+
+.mark-toggle__icon::before,
+.mark-toggle__icon::after {
+  content: "";
+  position: absolute;
+  inset: calc(50% - 0.7px) 0;
+  background: currentColor;
+}
+
+.mark-toggle__icon::after {
+  rotate: 90deg;
+}
+
+/* В окне плюс повёрнут в «×» */
+.mark-toggle--close .mark-toggle__icon {
+  rotate: 45deg;
+}
+
+.mark-toggle:hover .mark-toggle__icon {
+  rotate: 360deg;
+}
+
+.mark-toggle--close:hover .mark-toggle__icon {
+  rotate: 405deg;
+}
+
+.mark-toggle:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mark-toggle__icon {
+    transition: rotate 0.6s ease;
+  }
+}
+
+/* ---------- mark-story: окно с историей знака ---------- */
+
+.mark-story {
+  max-height: calc(100dvh - 2 * var(--space-4));
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-text);
+  overflow-y: auto;
+}
+
+/* Карточка 480 и кнопка закрытия справа от неё, как в Figma */
+.mark-story:popover-open {
+  display: grid;
+  grid-template-columns: 480px 56px;
+  column-gap: var(--space-2);
+  align-items: start;
+}
+
+.mark-story::backdrop {
+  background: var(--color-scrim);
+}
+
+.mark-story__card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: var(--space-4) var(--space-4) 36px;
+  border-radius: var(--space-3);
+  background: var(--color-surface);
+}
+
+.mark-story__eyebrow {
+  color: var(--color-muted);
+}
+
+.mark-story__title {
+  margin-top: calc(var(--space-1) - 20px);
+}
+
+.mark-story__coin {
+  position: relative;
+  height: 360px;
+  border-radius: 4px;
+  background: var(--color-media-dark);
+  overflow: hidden;
+}
+
+/* Монета чуть смещена от центра круга — как в Figma */
+.mark-story__ring,
+.mark-story__photo {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+}
+
+.mark-story__ring {
+  width: 240px;
+  translate: -50% -50%;
+}
+
+.mark-story__photo {
+  width: 263px;
+  border-radius: 100px;
+  translate: calc(-50% - 5.25px) calc(-50% + 1.25px);
+}
+
+.mark-story__caption {
+  position: absolute;
+  left: var(--space-2);
+  bottom: var(--space-2);
+  color: var(--color-muted-on-dark);
+}
+
+.mark-story__close {
+  position: sticky;
+  top: 0;
+  margin-top: -4px;
 }
 
 .quote__text {
@@ -430,48 +836,194 @@
 
 /* ---------- case page ---------- */
 
+/* Три колонки: оглавление | метка раздела | текст. Обложка — на всю ширину. */
 .case {
   display: grid;
   grid-template-columns: var(--case-columns);
   column-gap: var(--grid-gutter);
   margin-inline: var(--grid-margin);
-  padding-top: var(--space-4);
+}
+
+.case__hero {
+  display: grid;
+  grid-template-columns: subgrid;
+  grid-column: 2 / 4;
+  padding-top: calc(var(--space-4) + var(--space-1));
+}
+
+.case__title {
+  grid-column: 1 / -1;
+}
+
+.case__cover {
+  grid-column: 1 / -1;
+  margin-top: calc(var(--space-4) * 2);
+}
+
+.case__cover img,
+.case__cover video {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .case__aside {
   position: sticky;
-  top: var(--space-4);
+  top: calc(var(--header-height) + var(--space-4));
   grid-column: 1;
-  grid-row: 1;
   align-self: start;
-}
-
-.case__number,
-.case__subtitle {
-  color: var(--color-muted);
-}
-
-.case__subtitle {
-  margin-top: 4px;
+  margin-top: calc(var(--space-4) * 2 + var(--space-3));
 }
 
 .case__content {
   display: grid;
   grid-template-columns: subgrid;
-  grid-column: 2 / 5;
-  grid-row: 1;
-}
-
-.case__lead {
   grid-column: 2 / 4;
-  text-indent: 4ch;
+  margin-top: calc(var(--space-4) * 2);
 }
 
-/* toc */
+/* meta: PRODUCT / ROLE / TEAM / TIMELINE */
 
-.toc {
+.case-meta {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-3) var(--grid-gutter);
+  grid-column: 1 / -1;
+  margin-top: var(--space-6);
+  padding-top: var(--space-3);
+  border-top: var(--rule-width) solid var(--color-rule);
+}
+
+.case-meta__label {
+  color: var(--color-muted);
+}
+
+.case-meta__value {
+  margin-top: 12px;
+}
+
+/* stats: цифры кейса */
+
+.case-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--grid-gutter);
+  grid-column: 1 / -1;
+  padding-top: var(--space-3);
+  border-top: var(--rule-width) solid var(--color-rule);
+}
+
+.case-stats__item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 176px;
+  padding: 20px;
+  background: var(--color-surface-sunken);
+}
+
+.case-stats__label,
+.case-stats__text {
+  color: var(--color-muted);
+}
+
+.case-stats__text {
+  margin-top: 6px;
+}
+
+/* chapter: раздел кейса — метка слева, текст справа, картинки на всю ширину */
+
+.chapter {
+  display: grid;
+  grid-template-columns: subgrid;
+  grid-column: 1 / -1;
+  align-items: start;
+  margin-top: var(--space-12);
+  padding-top: var(--space-4);
+  border-top: var(--rule-width) solid var(--color-rule);
+}
+
+/* «[ ABOUT ]» в шапке кейса: без линейки */
+.chapter--intro {
+  margin-top: calc(var(--space-4) * 2);
+  padding-top: 0;
+  border-top: 0;
+}
+
+.chapter__label {
+  grid-column: 1;
+  padding-top: 4px;
+}
+
+.chapter__body {
+  grid-column: 2;
+}
+
+/* Второй заголовок внутри раздела — после картинки, без новой метки */
+.chapter__body--continued {
   margin-top: var(--space-6);
 }
+
+.chapter__title + *,
+.chapter__body > p + p {
+  margin-top: var(--space-2);
+}
+
+.chapter__list {
+  margin-top: var(--space-2);
+}
+
+.chapter__list li + li {
+  margin-top: var(--space-1);
+}
+
+.chapter__note {
+  margin-top: var(--space-6);
+  color: var(--color-muted);
+}
+
+.chapter__closing {
+  margin-top: var(--space-3);
+}
+
+.chapter__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-6);
+  margin-top: var(--space-2);
+}
+
+.chapter__link {
+  color: var(--color-accent-active);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.chapter__link:hover {
+  text-decoration: none;
+}
+
+.chapter__link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.chapter__figure {
+  grid-column: 1 / -1;
+  margin-top: var(--space-6);
+}
+
+.chapter__figure img {
+  width: 100%;
+}
+
+.chapter__caption {
+  max-width: 704px;
+  margin-top: var(--space-2);
+  color: var(--color-muted);
+}
+
+/* toc: оглавление кейса в левой колонке */
 
 .toc__title {
   color: var(--color-muted);
@@ -504,7 +1056,8 @@
 }
 
 .toc__link.is-active {
-  color: var(--color-accent);
+  color: var(--color-accent-active);
+  font-weight: 500;
 }
 
 .toc__link.is-active::before {
@@ -513,121 +1066,7 @@
   inset-block: 0;
   left: calc(var(--rule-width) * -1);
   width: var(--toc-marker-width);
-  background: var(--color-accent);
-}
-
-/* step */
-
-.step {
-  display: grid;
-  grid-template-columns: subgrid;
-  grid-column: 1 / -1;
-  align-items: start;
-  margin-top: var(--space-12);
-  padding-top: var(--space-3);
-  border-top: var(--rule-width) solid var(--color-rule);
-  scroll-margin-top: var(--space-4);
-}
-
-.case__lead + .step {
-  margin-top: var(--space-3);
-}
-
-.step__intro {
-  grid-column: 1;
-}
-
-.step__counter,
-.step__text,
-.step__keywords {
-  color: var(--color-muted);
-}
-
-.step__title {
-  margin-top: 12px;
-}
-
-.step__text {
-  margin-top: var(--space-2);
-}
-
-.step__keywords {
-  margin-top: var(--space-3);
-}
-
-/* figure */
-
-.figure--small {
-  grid-column: 2;
-}
-
-.figure--medium {
-  grid-column: 3;
-}
-
-.figure--wide {
-  grid-column: 1 / -1;
-  margin-top: calc(var(--space-6) + var(--space-2));
-}
-
-.figure__image {
-  width: 100%;
-}
-
-.figure__media--placeholder {
-  position: relative;
-  padding: 12px;
-  background: var(--color-placeholder);
-}
-
-.figure--small .figure__media--placeholder {
-  aspect-ratio: 260 / 320;
-}
-
-.figure--medium .figure__media--placeholder {
-  aspect-ratio: 534 / 420;
-}
-
-.figure--wide .figure__media--placeholder {
-  aspect-ratio: 1004 / 620;
-}
-
-.figure--screen .figure__media--placeholder {
-  aspect-ratio: 259 / 561;
-}
-
-.figure__placeholder {
-  color: var(--color-muted);
-}
-
-.figure__inset {
-  position: absolute;
-  top: 26%;
-  left: 2%;
-  width: 93%;
-}
-
-.figure__caption,
-.figure--screen .figure__title {
-  margin-top: 12px;
-}
-
-.figure--wide .figure__caption {
-  max-width: 810px;
-}
-
-.figure__text {
-  margin-top: 4px;
-  color: var(--color-muted);
-}
-
-/* screens */
-
-.screens {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-6) var(--grid-gutter);
-  grid-column: 2 / -1;
+  background: var(--color-accent-active);
 }
 
 /* next case */
@@ -636,26 +1075,27 @@
   display: grid;
   grid-template-columns: subgrid;
   grid-column: 1 / -1;
-  align-items: baseline;
   margin-top: var(--space-12);
-  padding-top: var(--space-4);
-  padding-bottom: var(--space-12);
-  border-top: var(--rule-width) solid var(--color-rule);
+  padding-block: 28px;
+  border-block: var(--rule-width) solid var(--color-rule);
 }
 
 .next-case__label {
-  grid-column: 2;
+  grid-column: 1;
+  padding-top: 4px;
   color: var(--color-muted);
 }
 
 .next-case__title {
-  grid-column: 3;
+  grid-column: 1;
+  margin-top: var(--space-1);
 }
 
 .next-case__link {
-  grid-column: 4;
-  justify-self: end;
-  color: var(--color-accent);
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: start;
+  color: var(--color-accent-active);
 }
 
 .next-case__link:hover {
@@ -667,29 +1107,80 @@
   outline-offset: 2px;
 }
 
+/* Футер кейса стоит на сетке кейса; линейка над ним — нижняя у «Next case» */
+.footer--case {
+  grid-template-columns: var(--case-columns);
+  padding-block: 28px;
+  border-top: 0;
+}
+
+.footer--case .footer__copy,
+.footer--case .footer__top {
+  color: var(--color-muted);
+}
+
+.footer--case .footer__copy {
+  grid-column: 2;
+}
+
+.footer--case .footer__top {
+  grid-column: 3;
+  justify-self: start;
+}
+
 /* ---------- mobile ---------- */
 
 @media (max-width: 767px) {
+  /* Шапка в две строки: имя и En / It сверху, меню снизу */
   .header {
-    display: flex;
     flex-wrap: wrap;
-    gap: var(--space-1) var(--space-2);
+    row-gap: 0;
+    padding-block: var(--space-1);
   }
 
   .header__nav {
-    gap: var(--space-2);
+    order: 1;
+    width: 100%;
+    gap: 0;
+    margin-inline: -12px;
   }
 
-  .header__lang {
-    margin-left: auto;
+  /* Панели на всю ширину шапки: dropdown не должен быть контейнером для панели
+     (perspective тоже создаёт контейнер, поэтому без наклона) */
+  .dropdown {
+    position: static;
+    perspective: none;
+  }
+
+  .dropdown__panel {
+    left: var(--grid-margin);
+    right: var(--grid-margin);
+    top: calc(100% + var(--space-1));
+  }
+
+  .dropdown__panel--projects,
+  .dropdown__panel--contact {
+    width: auto;
+  }
+
+  .dropdown__project {
+    grid-template-columns: 80px minmax(0, 1fr);
+  }
+
+  .dropdown__thumb {
+    width: 80px;
+    height: 50px;
+  }
+
+  .dropdown__year {
+    display: none;
   }
 
   .intro,
   .case-item,
   .section,
   .footer,
-  .case,
-  .header--case {
+  .case {
     grid-template-columns: minmax(0, 1fr);
     row-gap: var(--space-3);
   }
@@ -698,23 +1189,61 @@
   .case-item > *,
   .section > *,
   .footer > *,
-  .case > *,
-  .case__content > *,
-  .step > *,
   .principles > *,
-  .principles__item > *,
-  .next-case > * {
+  .principles__item > * {
     grid-column: 1 / -1;
     grid-row: auto;
     margin-top: 0;
   }
 
-  .case__content,
-  .step,
   .principles,
-  .principles__item,
-  .next-case {
+  .principles__item {
     row-gap: var(--space-3);
+  }
+
+  /* Кейс в одну колонку; отступы между частями остаются свои */
+  .case {
+    row-gap: 0;
+  }
+
+  .case > *,
+  .case__hero > *,
+  .case__content > *,
+  .chapter > *,
+  .next-case > * {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+
+  .case-meta,
+  .case-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .case-stats__item {
+    min-height: 140px;
+    padding: var(--space-2);
+  }
+
+  .chapter__label {
+    padding-top: 0;
+  }
+
+  .chapter__body {
+    margin-top: var(--space-2);
+  }
+
+  .chapter__body--continued {
+    margin-top: var(--space-6);
+  }
+
+  .next-case__link {
+    margin-top: var(--space-2);
+  }
+
+  .footer--case .footer__copy,
+  .footer--case .footer__top {
+    grid-column: 1 / -1;
   }
 
   .principles {
@@ -729,8 +1258,7 @@
     row-gap: var(--space-1);
   }
 
-  .intro__lead,
-  .case__lead {
+  .intro__lead {
     text-indent: 0;
   }
 
@@ -747,9 +1275,35 @@
 
   .case__aside {
     position: static;
+    margin-top: var(--space-6);
   }
 
-  .screens {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .case__content {
+    margin-top: var(--space-6);
+  }
+
+  .quotes__mark {
+    align-items: start;
+  }
+
+  /* Окно на всю ширину, кнопка закрытия — внутри карточки справа сверху */
+  .mark-story {
+    margin: auto;
+  }
+
+  .mark-story:popover-open {
+    grid-template-columns: minmax(0, 1fr);
+    width: calc(100% - 2 * var(--space-2));
+  }
+
+  .mark-story__card,
+  .mark-story__close {
+    grid-area: 1 / 1;
+  }
+
+  .mark-story__close {
+    justify-self: end;
+    margin: var(--space-2);
+    background: var(--color-control);
   }
 }

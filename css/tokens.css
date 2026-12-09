@@ -10,6 +10,20 @@
   --color-placeholder: #d9d9d6;
   --color-media-dark: #2a2a28;
   --color-accent: #f0643c;
+  --color-surface: #ffffff;                 /* карточка окна «The mark», кнопка закрытия */
+  --color-control: #e4e4df;                 /* фон кнопки «+» */
+  --color-muted-on-dark: #bfbfb8;           /* подпись на тёмной подложке */
+  --color-scrim: rgba(20, 20, 20, 0.55);    /* затемнение под окном */
+  --color-cover-rest: #282828;              /* фон видео-обложек в покое (как у Courier) */
+  --color-surface-hover: #f3f3f0;           /* строка выпадающей панели шапки под курсором */
+  --color-surface-sunken: #e2e2de;          /* плашки с цифрами на странице кейса */
+  --color-accent-active: #b83a0a;           /* активный пункт оглавления и ссылки в кейсе */
+
+  /* Тень — только у выпадающих панелей шапки */
+  --shadow-panel:
+    0 0 0 1px rgba(0, 0, 0, 0.04),
+    0 2px 6px rgba(0, 0, 0, 0.04),
+    0 18px 40px -12px rgba(0, 0, 0, 0.14);
 
   /* Гарнитура */
   --font-mono: "Geist Mono", ui-monospace, monospace;
@@ -27,8 +41,8 @@
   --grid-margin: var(--space-2);
   --grid-gutter: var(--space-2);
 
-  /* Сетка кейса: левая колонка + три колонки контента (388 / 178 / 260 / 534 при 1440) */
-  --case-columns: minmax(0, 388fr) minmax(0, 178fr) minmax(0, 260fr) minmax(0, 534fr);
+  /* Сетка кейса: оглавление + метка раздела + текст (351 / 321 / 704 при 1440) */
+  --case-columns: minmax(0, 351fr) minmax(0, 321fr) minmax(0, 704fr);
 
   /* Линейки */
   --rule-width: 1px;

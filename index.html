@@ -16,17 +16,66 @@
   </head>
   <body class="page">
     <header class="header" id="top">
-      <a class="header__logo" href="index.html" aria-label="Ainur Beisenova — home">
-        <img src="assets/images/logo-leaf.svg" alt="" width="40" height="40" />
+      <a class="header__brand" href="index.html" aria-label="Ainur Beisenova — home">
+        <img class="header__logo" src="assets/images/logo-leaf.svg" alt="" width="40" height="40" />
       </a>
-      <nav class="header__nav" aria-label="Contacts">
-        <!-- TODO: реальные ссылки на Telegram, CV, LinkedIn -->
-        <a class="text-caption header__link" href="#">Telegram ↗</a>
-        <a class="text-caption header__link" href="#">CV ↗</a>
-        <a class="text-caption header__link" href="#">LinkedIn ↗</a>
+      <nav class="header__nav" aria-label="Main">
+        <div class="dropdown" data-dropdown>
+          <button class="text-caption header__item dropdown__toggle" type="button" aria-expanded="false" aria-controls="menu-projects">Projects <svg class="dropdown__chevron" viewBox="0 0 10 10" width="9" height="9" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" /></svg></button>
+          <div class="dropdown__panel dropdown__panel--projects" id="menu-projects">
+            <a class="dropdown__project" href="cases/courier.html">
+              <video class="dropdown__thumb" src="assets/media/courier-cover.mp4" width="1676" height="1040" muted playsinline preload="metadata" aria-hidden="true"></video>
+              <span class="dropdown__info">
+                <span class="text-caption-medium">Medical Courier App</span>
+                <span class="text-caption dropdown__note">iOS · research → UI kit · diploma</span>
+              </span>
+              <span class="text-caption dropdown__year">2025 <span class="dropdown__go" aria-hidden="true">→</span></span>
+            </a>
+            <a class="dropdown__project" href="cases/memorisely.html">
+              <video class="dropdown__thumb" src="assets/media/memorisely-cover.mp4#t=0.2" width="1676" height="1040" muted playsinline preload="metadata" aria-hidden="true"></video>
+              <span class="dropdown__info">
+                <span class="text-caption-medium">Memorisely</span>
+                <span class="text-caption dropdown__note">AI design system · tokens · MCP</span>
+              </span>
+              <span class="text-caption dropdown__year">2024–25 <span class="dropdown__go" aria-hidden="true">→</span></span>
+            </a>
+            <a class="dropdown__project" href="cases/askbefore.html">
+              <video class="dropdown__thumb dropdown__thumb--dim" src="assets/media/askbefore-cover.mp4" width="1676" height="1040" muted playsinline preload="metadata" aria-hidden="true"></video>
+              <span class="dropdown__info">
+                <span class="text-caption-medium">AskBefore</span>
+                <span class="text-caption dropdown__note">MedTech · Berlin · mobile app</span>
+              </span>
+              <span class="text-caption dropdown__year">2024– <span class="dropdown__go" aria-hidden="true">→</span></span>
+            </a>
+          </div>
+        </div>
+        <a class="text-caption header__item" href="index.html#about">About</a>
+        <!-- TODO: реальные ссылки на CV, Telegram, LinkedIn -->
+        <a class="text-caption header__item" href="#">CV ↗</a>
+        <div class="dropdown" data-dropdown>
+          <button class="text-caption header__item dropdown__toggle" type="button" aria-expanded="false" aria-controls="menu-contact">Contact <svg class="dropdown__chevron" viewBox="0 0 10 10" width="9" height="9" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" /></svg></button>
+          <div class="dropdown__panel dropdown__panel--contact" id="menu-contact">
+            <a class="dropdown__contact" href="#">
+              <svg class="dropdown__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21 4L3 11l6 2 2 6 3-4 5 4 2-15z" /></svg>
+              <span class="text-caption">Telegram</span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+            <a class="dropdown__contact" href="#">
+              <svg class="dropdown__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7" /></svg>
+              <span class="text-caption">LinkedIn</span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+            <a class="dropdown__contact" href="mailto:beisenova2702@gmail.com" data-copy-email>
+              <svg class="dropdown__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg>
+              <span class="text-caption">Email</span>
+              <span class="text-caption dropdown__hint">copy</span>
+            </a>
+          </div>
+        </div>
       </nav>
       <p class="text-caption header__lang">En / It</p>
     </header>
+    <p class="text-caption toast" role="status" data-toast>Email copied</p>
 
     <main>
       <section class="intro">
@@ -51,46 +100,46 @@
         <article class="case-item">
           <h2 class="case-item__title">
             <span class="text-h2-bold">(01.1)</span>
-            <span class="text-h2">TAVO</span>
+            <span class="text-h2">Medical Courier App</span>
           </h2>
-          <p class="text-caption case-item__years">2022 — 2023</p>
-          <p class="text-caption-medium case-item__label">[Food app · Diploma project]</p>
-          <div class="case-item__cover">
-            <p class="text-caption case-item__cover-label">[ TAVO — cover ]</p>
+          <p class="text-caption case-item__years">2025</p>
+          <p class="text-caption-medium case-item__label">[ MedTech · Diploma project ]</p>
+          <div class="case-item__cover case-item__cover--video">
+            <video class="case-item__video" src="assets/media/courier-cover.mp4" width="1676" height="1040" muted loop playsinline preload="metadata" aria-hidden="true" data-hover-video></video>
           </div>
           <div class="case-item__aside">
             <dl class="case-item__meta">
               <div class="case-item__row">
                 <dt class="text-caption-medium case-item__key">Role</dt>
-                <dd class="text-body case-item__value">Solo, end-to-end</dd>
+                <dd class="text-body case-item__value">Solo, with a senior mentor</dd>
               </div>
               <div class="case-item__row">
                 <dt class="text-caption-medium case-item__key">Format</dt>
-                <dd class="text-body case-item__value">Mobile app</dd>
+                <dd class="text-body case-item__value">iOS app</dd>
               </div>
               <div class="case-item__row">
                 <dt class="text-caption-medium case-item__key">Process</dt>
-                <dd class="text-body case-item__value">Research, interviews, flows, UI, prototype</dd>
+                <dd class="text-body case-item__value">Research, entities, flows, UI kit, prototype</dd>
               </div>
               <div class="case-item__row">
                 <dt class="text-caption-medium case-item__key">Result</dt>
-                <dd class="text-body case-item__value">Diploma, defended</dd>
+                <dd class="text-body case-item__value">Diploma, certificate</dd>
               </div>
             </dl>
-            <p class="text-body case-item__summary">A food app taken from research and user interviews to flows, UI and a clickable prototype — my graduation project.</p>
-            <a class="text-link case-item__link" href="cases/tavo.html">View case →</a>
+            <p class="text-body case-item__summary">A delivery app for couriers who carry lab samples — where every minute and every degree matters. From research to a UI kit, my diploma project.</p>
+            <a class="text-link case-item__link" href="cases/courier.html">View case →</a>
           </div>
         </article>
 
         <article class="case-item">
           <h2 class="case-item__title">
             <span class="text-h2-bold">(01.2)</span>
-            <span class="text-h2">Memorize</span>
+            <span class="text-h2">Memorisely</span>
           </h2>
           <p class="text-caption case-item__years">2024 — 2025</p>
           <p class="text-caption-medium case-item__label">[ Design system · Bootcamp]</p>
-          <div class="case-item__cover">
-            <p class="text-caption case-item__cover-label">[ Memorize — cover ]</p>
+          <div class="case-item__cover case-item__cover--video case-item__cover--lift">
+            <video class="case-item__video" src="assets/media/memorisely-cover.mp4#t=0.2" width="1676" height="1040" muted loop playsinline preload="metadata" aria-hidden="true" data-hover-video></video>
           </div>
           <div class="case-item__aside">
             <dl class="case-item__meta">
@@ -112,7 +161,7 @@
               </div>
             </dl>
             <p class="text-body case-item__summary">A design system built from scratch — tokens, components and usage rules. Spotify was analysed as a reference for structure and patterns.</p>
-            <a class="text-link case-item__link" href="cases/memorize.html">View case →</a>
+            <a class="text-link case-item__link" href="cases/memorisely.html">View case →</a>
           </div>
         </article>
 
@@ -123,8 +172,8 @@
           </h2>
           <p class="text-caption case-item__years">2025 — 2026</p>
           <p class="text-caption-medium case-item__label">[ MedTech · Berlin startup ]</p>
-          <div class="case-item__cover">
-            <p class="text-caption case-item__cover-label">[ AskBefore — cover ]</p>
+          <div class="case-item__cover case-item__cover--video">
+            <video class="case-item__video case-item__video--dim" src="assets/media/askbefore-cover.mp4" width="1676" height="1040" muted loop playsinline preload="metadata" aria-hidden="true" data-hover-video></video>
           </div>
           <div class="case-item__aside">
             <dl class="case-item__meta">
@@ -243,7 +292,12 @@
             <span class="text-body quote__role">Founder, AskBefore</span>
           </figcaption>
         </figure>
-        <img class="quotes__symbol" src="assets/images/symbol-selinon-leaf.svg" alt="" width="62" height="62" />
+        <div class="quotes__mark">
+          <img class="quotes__symbol" src="assets/images/symbol-selinon-leaf.svg" alt="" width="62" height="62" />
+          <button class="mark-toggle" type="button" popovertarget="mark-story" aria-label="The mark">
+            <span class="mark-toggle__icon" aria-hidden="true"></span>
+          </button>
+        </div>
         <figure class="quote quote--third">
           <blockquote class="text-body quote__text">“[Quote — 2–3 sentences about working together. Ask Developer.]”</blockquote>
           <figcaption class="quote__author">
@@ -251,6 +305,25 @@
             <span class="text-body quote__role">Full-stack, AskBefore</span>
           </figcaption>
         </figure>
+
+        <!-- Окно «The mark»: открывается кнопкой «+» через popover, работает без JS -->
+        <div class="mark-story" id="mark-story" popover role="dialog" aria-labelledby="mark-story-title">
+          <div class="mark-story__card">
+            <p class="text-label-small mark-story__eyebrow">[ THE MARK ]</p>
+            <h2 class="text-title mark-story__title" id="mark-story-title">A leaf from a 2,500-year-old coin.</h2>
+            <figure class="mark-story__coin">
+              <img class="mark-story__ring" src="assets/images/mark/dotted-circle.png" alt="" width="240" height="240" />
+              <img class="mark-story__photo" src="assets/images/mark/coin.png" alt="" width="263" height="265" />
+              <figcaption class="text-micro mark-story__caption">Selinon leaf · Selinunte, 6th c. BC · redrawn as a line</figcaption>
+            </figure>
+            <p class="text-small mark-story__text">My mark comes from the earliest coins of Selinunte, an ancient Greek city in Sicily. From the 6th century BC they carried a leaf of wild celery — selinon (σέλινον), the plant that gave the city its name.</p>
+            <p class="text-small mark-story__text">The idea started at the Museo Archeologico Regionale “Antonino Salinas” in Palermo, among coins that have survived for two and a half thousand years.</p>
+            <p class="text-small mark-story__text">For me it is a sign of place, nature and Sicilian history — and of growth and balance. I redrew it as one calm line, so an ancient symbol can live on a screen today.</p>
+          </div>
+          <button class="mark-toggle mark-toggle--close mark-story__close" type="button" popovertarget="mark-story" popovertargetaction="hide" aria-label="Close">
+            <span class="mark-toggle__icon" aria-hidden="true"></span>
+          </button>
+        </div>
       </section>
     </main>
 
