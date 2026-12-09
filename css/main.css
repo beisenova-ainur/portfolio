@@ -176,14 +176,8 @@
   flex-direction: column;
 }
 
-.dropdown__note,
-.dropdown__year {
+.dropdown__note {
   color: var(--color-muted);
-}
-
-.dropdown__go {
-  color: var(--color-accent);
-  opacity: 0;
 }
 
 .dropdown__project:hover,
@@ -193,10 +187,6 @@
 
 .dropdown__project:hover .dropdown__thumb {
   filter: none;
-}
-
-.dropdown__project:hover .dropdown__go {
-  opacity: 1;
 }
 
 /* Contact */
@@ -239,10 +229,6 @@
 
   .dropdown__thumb {
     transition: filter 0.5s ease;
-  }
-
-  .dropdown__go {
-    transition: opacity 0.3s ease;
   }
 }
 
@@ -1167,16 +1153,12 @@
   }
 
   .dropdown__project {
-    grid-template-columns: 80px minmax(0, 1fr);
+    grid-template-columns: 80px minmax(0, 1fr) auto;
   }
 
   .dropdown__thumb {
     width: 80px;
     height: 50px;
-  }
-
-  .dropdown__year {
-    display: none;
   }
 
   .intro,
