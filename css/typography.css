@@ -32,6 +32,13 @@
   line-height: 1.4;
 }
 
+.text-h1-semibold {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
 /* H2 · 16 */
 .text-h2 {
   font-family: var(--font-mono);

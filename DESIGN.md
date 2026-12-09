@@ -39,6 +39,7 @@ typography:
   family: "Geist Mono"
   h1:             { size: 18px, weight: 500, line-height: 1.4 }
   h1-regular:     { size: 18px, weight: 400, line-height: 1.4 }
+  h1-semibold:    { size: 18px, weight: 600, line-height: 1.4 }
   h2:             { size: 16px, weight: 500, line-height: 1.4 }
   h2-bold:        { size: 16px, weight: 700, line-height: 1.4 }
   body:           { size: 16px, weight: 400, line-height: 1.45 }
@@ -87,7 +88,7 @@ components:
   intro-name:    { text: "{typography.h1}", color: "{colors.text}" }
   intro-role:    { text: "{typography.h1}", color: "{colors.muted}" }
   intro-lead:    { text: "{typography.h1}", color: "{colors.text}" }
-  section-title: { number: "{typography.h2-bold}", label: "{typography.h2}" }
+  section-title: { number: "{typography.h1-semibold}, [NN]", label: "{typography.h1-semibold}", gap: 12px }
   meta-label:    { text: "{typography.caption-bold}", color: "{colors.muted}" }
   case-meta-row: { label: "{typography.caption-medium} {colors.muted}", value: "{typography.body} {colors.text}", divider: "1px {colors.rule-soft}" }
   case-meta:     { columns: 4, label: "{typography.label} {colors.muted}", value: "{typography.body}", border-top: "1px {colors.rule}" }
@@ -141,9 +142,10 @@ Source of truth в коде — `css/tokens.css`, `css/typography.css`, `css/mai
 | Класс | Кегль / интерлиньяж | Вес | Где |
 |---|---|---|---|
 | `text-h1` | 18 / 1.4 | 500 | имя, роль, лид в интро, название кейса |
-| `text-h1-regular` | 18 / 1.4 | 400 | подзаголовок кейса, номер `(01.3)` |
-| `text-h2` | 16 / 1.4 | 500 | название секции, имя кейса в списке |
-| `text-h2-bold` | 16 / 1.4 | 700 | номер секции `(02)` |
+| `text-h1-regular` | 18 / 1.4 | 400 | годы кейса в списке `(2025)`, серым |
+| `text-h1-semibold` | 18 / 1.4 | 600 | заголовки секций и кейсов на главной: `[02] About me`, `[01.1] Medical Courier App` |
+| `text-h2` | 16 / 1.4 | 500 | сейчас не используется |
+| `text-h2-bold` | 16 / 1.4 | 700 | сейчас не используется |
 | `text-body` | 16 / 1.45 | 400 | абзацы, значения в мета-таблице |
 | `text-body-medium` | 16 / 1.45 | 500 | описание принципа, активный пункт TOC |
 | `text-body-bold` | 16 / 1.45 | 700 | лейбл «Principles» |
@@ -168,7 +170,7 @@ Source of truth в коде — `css/tokens.css`, `css/typography.css`, `css/mai
 - Шапка: 88 px до нижней линейки, закреплена сверху (`position: sticky`), фон `bg`, контент уходит под неё. Слева только логотип 40×40 (ссылка на главную); справа меню Projects ▾ · About · CV ↗ · Contact ▾ и En / It. Якоря получают `scroll-margin-top` на высоту шапки, липкие элементы ниже считают `top` от `--header-height`.
 - Мобильная шапка: две строки — логотип и En / It сверху, меню снизу; выпадающие панели на всю ширину между полями.
 - Интро: имя и роль в 1-й колонке, лид — колонки 3–5, отступ первой строки (в тексте ведущие пробелы). Ниже — «Now» (кол. 1), «Focus» (кол. 2) и «Education» (кол. 3), справа «Scroll ↓».
-- Кейс в списке: строка заголовка `(2025) Medical Courier App` — годы в скобках жирным вместо номера, отдельной колонки с годами нет; подпись проекта (кол. 2); ниже обложка на колонки 1–3 (520 px высотой) и справа мета-таблица на колонки 4–5 (лейбл в кол. 4, значение в кол. 5), описание и «View case →» между двумя сильными линейками, прижаты к низу обложки.
+- Кейс в списке: строка заголовка `[01.1] Medical Courier App (2025)` — номер и название полужирным 18, годы после названия обычным серым, отступ 12; отдельной колонки с годами нет; подпись проекта (кол. 2); ниже обложка на колонки 1–3 (520 px высотой) и справа мета-таблица на колонки 4–5 (лейбл в кол. 4, значение в кол. 5), описание и «View case →» между двумя сильными линейками, прижаты к низу обложки.
 - About: портрет на колонки 1–2 (560 px), фото «sunset» в кол. 3 прижато к низу, имя и Info в кол. 4, список фактов в кол. 5.
 - How I work: лид в кол. 3–5, таблица из 4 строк: «Principles» (кол. 2), номер + название (кол. 3), описание (кол. 4), инструменты серым (кол. 5).
 - Kind words: три цитаты в колонках 2, 3 (смещена вниз) и 5; символ-лист в кол. 4, под ним по центру кнопка «+», открывающая окно «The mark».
@@ -190,7 +192,7 @@ Source of truth в коде — `css/tokens.css`, `css/typography.css`, `css/mai
 - **Header** — закреплён сверху. Логотип без подписи — ссылка на главную (имя есть в интро). Меню: Projects ▾ (выпадающий список кейсов), About (якорь), CV ↗, Contact ▾ (Telegram, LinkedIn, Email), затем En / It серым. Пункт под курсором или открытый — плашка `control` с радиусом 4. Линейка `rule-soft` (серая) снизу в пределах полей. Одинаков на главной и на кейсе («← All work» убран: на главную ведёт логотип, на другие кейсы — Projects).
 - **Dropdown** — белая панель с тенью «вплывает» с лёгким наклоном (rotateX), шеврон поворачивается. Открывается наведением (CSS, работает без JS), фокусом с клавиатуры и кликом (`is-open` от JS); закрывается кликом мимо и Esc. В Projects строка: миниатюра — кадр покоя видео-обложки, чёрно-белый, при наведении цветной; название, подпись серым и «↗» серым, как в Contact; годов нет. В Contact строка: линейная иконка 16 px, название, «↗» или «copy» серым.
 - **Toast** — «Email copied»: тёмная пилюля снизу по центру, появляется на 1.6 с после копирования адреса. Текст в HTML; без JS пункт Email — обычный mailto.
-- **Section title** — `(NN)` жирным + название Medium в одну строку, над ним сильная линейка через всю ширину.
+- **Section title** — `[NN]` и название полужирным 18 в одну строку через 12 px, над ним сильная линейка через всю ширину.
 - **Case card** — не карточка: обложка + мета-таблица на линейках. Ссылка «View case →» акцентным цветом между двумя сильными линейками.
 - **Meta table** — пары лейбл (`muted`, Medium) / значение (`text`, Regular), разделитель `rule-soft`.
 - **Principles table** — строки на `rule-soft`, четыре колонки.
