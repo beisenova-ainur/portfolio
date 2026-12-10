@@ -998,6 +998,11 @@
   text-underline-offset: 3px;
 }
 
+/* ссылка внутри абзаца — цвета текста, только подчёркивание */
+.chapter__link--inline {
+  color: inherit;
+}
+
 .chapter__link:hover {
   text-decoration: none;
 }
