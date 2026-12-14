@@ -21,14 +21,16 @@
 
 /* ---------- header ---------- */
 
-/* Шапка закреплена сверху. Линейка снизу — в пределах полей страницы, как у секций. */
+/* Шапка закреплена сверху. Линейка снизу — в пределах полей страницы, как у секций.
+   Стоит на той же 5-колоночной сетке, что и блоки главной. */
 .header {
   position: sticky;
   top: 0;
   z-index: 10;
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
   align-items: center;
-  gap: var(--space-2);
+  column-gap: var(--grid-gutter);
   min-height: var(--header-height);
   padding-inline: var(--grid-margin);
   background:
@@ -43,13 +45,39 @@
 
 .header__brand {
   display: flex;
-  margin-right: auto;
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
 }
 
+/* Меню на колонках 2–5: текст «Projects» по линии 4-й колонки, «Contact» — 5-й.
+   --header-lang-space — место справа под «En / It», меню туда не заходит;
+   ширина колонки считается от ширины меню плюс это место.
+   12px — внутренний отступ пункта: по линии стоит текст, а не подложка.
+   Если места мало, сначала сжимается левая дорожка, потом Contact сдвигается влево. */
 .header__nav {
-  display: flex;
+  --header-lang-space: 80px;
+  --header-col: calc((100% + var(--header-lang-space) - 3 * var(--grid-gutter)) / 4);
+  display: grid;
+  grid-column: 2 / -1;
+  grid-row: 1;
+  grid-template-columns:
+    minmax(0, calc(2 * var(--header-col) + 2 * var(--grid-gutter) - 18px))
+    repeat(3, max-content)
+    minmax(0, 1fr)
+    minmax(max-content, calc(var(--header-col) + 12px - var(--header-lang-space)));
   align-items: center;
-  gap: 6px;
+  column-gap: 6px;
+  margin-right: var(--header-lang-space);
+}
+
+.header__nav > :first-child {
+  grid-column: 2;
+}
+
+.header__nav > :last-child {
+  grid-column: -2;
+  justify-self: start;
 }
 
 .header__item {
@@ -71,7 +99,9 @@
 }
 
 .header__lang {
-  margin-left: 14px;
+  grid-column: -2;
+  grid-row: 1;
+  justify-self: end;
   color: var(--color-muted);
 }
 
@@ -309,6 +339,11 @@
   color: var(--color-muted);
 }
 
+/* небольшой отступ, чтобы лейбл отделялся от значения */
+.intro__value {
+  margin-top: var(--space-1);
+}
+
 .intro__scroll {
   grid-column: 5;
   grid-row: 2;
@@ -339,11 +374,6 @@
 .case-item__title {
   display: flex;
   flex-wrap: wrap;
-/* небольшой отступ, чтобы лейбл отделялся от значения */
-.intro__value {
-  margin-top: var(--space-1);
-}
-
   column-gap: 12px;
   grid-column: 1 / 3;
   grid-row: 1;
@@ -1144,12 +1174,18 @@
 @media (max-width: 767px) {
   /* Шапка в две строки: имя и En / It сверху, меню снизу */
   .header {
+    display: flex;
     flex-wrap: wrap;
     row-gap: 0;
     padding-block: var(--space-1);
   }
 
+  .header__brand {
+    margin-right: auto;
+  }
+
   .header__nav {
+    display: flex;
     order: 1;
     width: 100%;
     gap: 0;
