@@ -339,6 +339,11 @@
 .case-item__title {
   display: flex;
   flex-wrap: wrap;
+/* небольшой отступ, чтобы лейбл отделялся от значения */
+.intro__value {
+  margin-top: var(--space-1);
+}
+
   column-gap: 12px;
   grid-column: 1 / 3;
   grid-row: 1;
