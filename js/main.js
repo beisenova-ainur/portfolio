@@ -124,8 +124,9 @@
   });
 })();
 
-// Email в Contact: копирует адрес и показывает подсказку из HTML ([data-toast]).
-// Если копирование недоступно, ссылка работает как обычный mailto.
+// Email в Contact: ссылка открывает почту как обычный mailto, а скрипт
+// заодно копирует адрес и показывает подсказку из HTML ([data-toast]) —
+// на случай, если почтовой программы у посетителя нет.
 (function initCopyEmail() {
   const links = document.querySelectorAll("[data-copy-email]");
   const toast = document.querySelector("[data-toast]");
@@ -134,8 +135,7 @@
   let timer;
 
   links.forEach((link) => {
-    link.addEventListener("click", (event) => {
-      event.preventDefault();
+    link.addEventListener("click", () => {
       const address = link.getAttribute("href").replace("mailto:", "");
 
       navigator.clipboard
@@ -145,9 +145,7 @@
           clearTimeout(timer);
           timer = setTimeout(() => toast.classList.remove("is-visible"), 1600);
         })
-        .catch(() => {
-          window.location.href = link.href;
-        });
+        .catch(() => {});
     });
   });
 })();
