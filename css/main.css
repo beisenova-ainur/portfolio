@@ -947,10 +947,14 @@
   border-top: var(--rule-width) solid var(--color-rule);
 }
 
+/* Карточка — две строки общей сетки (subgrid): подписи в ряду карточек
+   на одной линии, цифры тоже, даже если подпись или описание переносятся */
 .case-stats__item {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  row-gap: 0;
+  align-content: start;
   min-height: 176px;
   padding: 20px;
   background: var(--color-surface-sunken);
@@ -959,6 +963,10 @@
 .case-stats__label,
 .case-stats__text {
   color: var(--color-muted);
+}
+
+.case-stats__label {
+  margin-bottom: var(--space-3);
 }
 
 .case-stats__text {
