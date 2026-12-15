@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AskBefore — Ainur Beisenova</title>
+    <link rel="icon" href="../../assets/favicon.ico" sizes="any" />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="../../assets/icon-512.png" type="image/png" sizes="512x512" />
+    <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="../../css/tokens.css" />
+    <link rel="stylesheet" href="../../css/reset.css" />
+    <link rel="stylesheet" href="../../css/typography.css" />
+    <link rel="stylesheet" href="../../css/main.css" />
+    <script src="../../js/main.js" defer></script>
+  </head>
+  <body class="page">
+    <header class="header header--case">
+      <a class="header__brand" href="../index.html" aria-label="Ainur Beisenova — pagina iniziale">
+        <img class="header__logo" src="../../assets/images/logo-leaf.svg" alt="" width="40" height="40" />
+      </a>
+      <nav class="header__nav" aria-label="Principale">
+        <div class="dropdown" data-dropdown>
+          <button class="text-caption header__item dropdown__toggle" type="button" aria-expanded="false" aria-controls="menu-projects">Progetti <svg class="dropdown__chevron" viewBox="0 0 10 10" width="9" height="9" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" /></svg></button>
+          <div class="dropdown__panel dropdown__panel--projects" id="menu-projects">
+            <a class="dropdown__project" href="../cases/courier.html">
+              <video class="dropdown__thumb" src="../../assets/media/courier-cover.mp4" width="1676" height="1040" muted playsinline preload="metadata" aria-hidden="true"></video>
+              <span class="dropdown__info">
+                <span class="text-caption-medium">Medical Courier App</span>
+                <span class="text-caption dropdown__note">iOS · ricerca → UI kit · diploma</span>
+              </span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+            <a class="dropdown__project" href="../cases/memorisely.html">
+              <video class="dropdown__thumb" src="../../assets/media/memorisely-cover.mp4#t=0.2" width="1676" height="1040" muted playsinline preload="metadata" aria-hidden="true"></video>
+              <span class="dropdown__info">
+                <span class="text-caption-medium">Memorisely</span>
+                <span class="text-caption dropdown__note">Design system con AI · token · MCP</span>
+              </span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+            <a class="dropdown__project" href="../cases/askbefore.html">
+              <video class="dropdown__thumb dropdown__thumb--dim" src="../../assets/media/askbefore-cover.mp4" width="1676" height="1040" muted playsinline preload="metadata" aria-hidden="true"></video>
+              <span class="dropdown__info">
+                <span class="text-caption-medium">AskBefore</span>
+                <span class="text-caption dropdown__note">MedTech · Berlino · app mobile</span>
+              </span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+        <a class="text-caption header__item" href="../index.html#about">Chi sono</a>
+        <a class="text-caption header__item" href="https://drive.google.com/file/d/1SyczNdjin-9sSjA5vOsmXFpi9Eu_26DV/view?usp=sharing" target="_blank" rel="noopener">CV ↗</a>
+        <div class="dropdown" data-dropdown>
+          <button class="text-caption header__item dropdown__toggle" type="button" aria-expanded="false" aria-controls="menu-contact">Contatti <svg class="dropdown__chevron" viewBox="0 0 10 10" width="9" height="9" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" /></svg></button>
+          <div class="dropdown__panel dropdown__panel--contact" id="menu-contact">
+            <a class="dropdown__contact" href="https://t.me/product_designer_BA" target="_blank" rel="noopener">
+              <svg class="dropdown__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21 4L3 11l6 2 2 6 3-4 5 4 2-15z" /></svg>
+              <span class="text-caption">Telegram</span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+            <a class="dropdown__contact" href="https://www.linkedin.com/in/ainura-beisenova" target="_blank" rel="noopener">
+              <svg class="dropdown__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7" /></svg>
+              <span class="text-caption">LinkedIn</span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+            <a class="dropdown__contact" href="mailto:beisenova2702@gmail.com" data-copy-email>
+              <svg class="dropdown__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg>
+              <span class="text-caption">Email</span>
+              <span class="text-caption dropdown__hint">copia</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+      <nav class="header__lang" aria-label="Lingua">
+        <a class="text-caption header__lang-link" href="../../cases/askbefore.html" hreflang="en" lang="en">En</a>
+        <span class="text-caption" aria-hidden="true">/</span>
+        <a class="text-caption-bold header__lang-link" href="askbefore.html" hreflang="it" aria-current="page">It</a>
+      </nav>
+    </header>
+    <p class="text-caption toast" role="status" data-toast>Email copiata</p>
+
+    <main class="case">
+      <div class="case__hero">
+        <h1 class="text-display case__title">Progettare un modo riservato per due partner di scambiarsi i risultati dei test IST — di persona, con un codice QR.</h1>
+
+        <dl class="case-meta">
+          <div>
+            <dt class="text-label case-meta__label">PRODOTTO</dt>
+            <dd class="text-body case-meta__value">AskBefore · Berlin MedTech</dd>
+          </div>
+          <div>
+            <dt class="text-label case-meta__label">RUOLO</dt>
+            <dd class="text-body case-meta__value">UX/UI designer</dd>
+          </div>
+          <div>
+            <dt class="text-label case-meta__label">TEAM</dt>
+            <dd class="text-body case-meta__value">Ksenia Shevelyova (product design), sviluppatori</dd>
+          </div>
+          <div>
+            <dt class="text-label case-meta__label">DURATA</dt>
+            <dd class="text-body case-meta__value">07.2025 — oggi · iOS e Android</dd>
+          </div>
+        </dl>
+
+        <section class="chapter chapter--intro" aria-labelledby="about-title">
+          <h2 class="text-label chapter__label" id="about-title">[ IL PROGETTO ]</h2>
+          <div class="chapter__body">
+            <p class="text-body"><a class="chapter__link chapter__link--inline" href="https://www.askbefore.eu" target="_blank" rel="noopener">AskBefore</a> è una mappa di cliniche dove fare i test per le IST e uno scambio riservato dei risultati tra partner. Ho progettato l’app mobile insieme a Ksenia Shevelyova — lei ha guidato il product design, io ho costruito con lei flussi e schermate. Ecco come uno scenario che nessuno aveva mai realizzato è diventato un’app.</p>
+          </div>
+        </section>
+      </div>
+
+      <figure class="case__cover">
+        <img src="../../assets/images/cases/askbefore/cover.jpg" alt="" width="2816" height="1012" />
+      </figure>
+
+      <aside class="case__aside">
+        <nav class="toc" aria-label="Contesto" data-toc>
+          <p class="text-body-bold toc__title">Contesto</p>
+          <ol class="toc__list">
+            <li><a class="text-body toc__link" href="#background">01  Contesto</a></li>
+            <li><a class="text-body toc__link" href="#challenge">02  La sfida</a></li>
+            <li><a class="text-body toc__link" href="#design-sprint">03  Design sprint</a></li>
+            <li><a class="text-body toc__link" href="#desktop-audit">04  Audit desktop</a></li>
+            <li><a class="text-body toc__link" href="#flow">05  Flusso</a></li>
+            <li><a class="text-body toc__link" href="#handoff">06  Handoff</a></li>
+            <li><a class="text-body toc__link" href="#showcase">07  Schermate</a></li>
+            <li><a class="text-body toc__link" href="#takeaways">08  Cosa ho imparato</a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <div class="case__content">
+        <ul class="case-stats">
+          <li class="case-stats__item">
+            <p class="text-label case-stats__label">[ 01 ]</p>
+            <div>
+              <p class="text-stat">7 → 3</p>
+              <p class="text-body case-stats__text">passaggi obbligatori prima del QR</p>
+            </div>
+          </li>
+          <li class="case-stats__item">
+            <p class="text-label case-stats__label">[ 02 ]</p>
+            <div>
+              <p class="text-stat">0</p>
+              <p class="text-body case-stats__text">analoghi per uno scambio di risultati via QR</p>
+            </div>
+          </li>
+          <li class="case-stats__item">
+            <p class="text-label case-stats__label">[ 03 ]</p>
+            <div>
+              <p class="text-stat">37</p>
+              <p class="text-body case-stats__text">task dal flusso a Figma</p>
+            </div>
+          </li>
+          <li class="case-stats__item">
+            <p class="text-label case-stats__label">[ 04 ]</p>
+            <div>
+              <p class="text-stat">60+</p>
+              <p class="text-body case-stats__text">componenti nel file dell’app</p>
+            </div>
+          </li>
+        </ul>
+
+        <section class="chapter" id="background" aria-labelledby="background-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="background-title">[ CONTESTO ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Quando sono arrivata, il prodotto funzionava — eppure le persone si perdevano.</h3>
+            <p class="text-body">Avevo già lavorato su AskBefore, al suo precedente design web. Dalle call con gli utenti sentivamo sempre la stessa cosa: le persone <strong class="text-body-medium">si perdevano subito dopo la registrazione</strong>, non si fidavano della passphrase e pensavano che dovesse essere una sola parola.</p>
+            <p class="text-body">Abbiamo mappato cosa provano mittente e destinatario a ogni passo. I cali nel percorso mostravano esattamente dove li perdevamo — e che <strong class="text-body-medium">serviva uno sprint</strong>, non un altro giro di correzioni.</p>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/askbefore/user-flows-before.png" alt="Flussi utente prima del redesign" width="1041" height="1765" loading="lazy" />
+            <figcaption class="text-body chapter__caption">01 · Il percorso emotivo del partner. Ogni calo è un momento in cui le persone hanno smesso di fidarsi del flusso.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="challenge" aria-labelledby="challenge-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="challenge-title">[ LA SFIDA ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Non c’era niente da copiare.</h3>
+            <p class="text-body">Due persone che si scambiano risultati medici di persona, con un QR — <strong class="text-body-medium">non abbiamo trovato un solo prodotto</strong> che lo facesse. App bancarie, file sharing e app di incontri ne risolvevano ciascuna un pezzo.</p>
+            <p class="text-body">Quindi la parte difficile non erano le schermate. Era inventare uno scenario di cui le persone <strong class="text-body-medium">si fidassero già al primo utilizzo</strong>.</p>
+          </div>
+        </section>
+
+        <section class="chapter" id="design-sprint" aria-labelledby="design-sprint-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="design-sprint-title">[ DESIGN SPRINT ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Abbiamo iniziato con uno sprint, non con le schermate.</h3>
+            <p class="text-body">Con il team abbiamo raccolto analoghi, valutato l’interfaccia su <strong class="text-body-medium">sette principi</strong> — semplice, ovvia, intuitiva, calma, facile, flessibile, umana — e trasformato ogni problema in una domanda <strong class="text-body-medium">“Come potremmo…”</strong>.</p>
+            <p class="text-body">Ognuno di noi aveva tre punti per votare. Le domande più votate sono passate ai <strong class="text-body-medium">Crazy 8</strong>, e gli schizzi sono diventati la prima versione del nuovo flusso.</p>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/askbefore/principles.png" alt="Principi valutati da 1 a 5" width="1041" height="488" loading="lazy" />
+            <figcaption class="text-body chapter__caption">02 · Abbiamo valutato l’interfaccia attuale da 1 a 5 su ogni principio.</figcaption>
+          </figure>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/askbefore/hmw-voting.png" alt="Domande “Come potremmo” e dot voting" width="1041" height="668" loading="lazy" />
+            <figcaption class="text-body chapter__caption">03 · Domande “Come potremmo”, dot voting e priorità.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="desktop-audit" aria-labelledby="desktop-audit-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="desktop-audit-title">[ AUDIT DESKTOP ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Il flusso desktop funzionava. Era questa la trappola.</h3>
+            <p class="text-body">Dopo lo sprint avevamo un flusso desktop funzionante, ma pieno di bug e momenti confusi. Per trovarli abbiamo fatto uno screenshot di <strong class="text-body-medium">ogni passo</strong> — per il mittente e per il destinatario.</p>
+            <p class="text-body">L’audit ha mostrato il vero problema: i partner si scambiano i risultati di persona, e <strong class="text-body-medium">nessuno porta un laptop a un appuntamento</strong>.</p>
+            <ul class="chapter__list">
+              <li class="text-body"><strong class="text-body-medium">Prima</strong> — una pagina desktop e link inviati in chat.</li>
+              <li class="text-body"><strong class="text-body-medium">Ora</strong> — un’app mobile e un QR monouso mostrato di persona.</li>
+            </ul>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/askbefore/desktop-flow.png" alt="Il flusso desktop reale, passo per passo" width="1041" height="1045" loading="lazy" />
+            <figcaption class="text-body chapter__caption">04 · Il flusso desktop reale, passo per passo: dove le persone si bloccavano e dove codice e flusso non coincidevano.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="flow" aria-labelledby="flow-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="flow-title">[ FLUSSO ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Prima la cartella, poi i risultati.</h3>
+            <p class="text-body">Ksenia ha avviato il nuovo flusso e lo abbiamo rifinito insieme. Abbiamo tagliato tutto ciò che doveva succedere prima ancora che il partner rispondesse.</p>
+            <p class="text-body">Ora il mittente salva una cartella e invia un invito <strong class="text-body-medium">senza risultati</strong> — il partner può ancora rifiutare. I risultati partono solo <strong class="text-body-medium">quando il partner condivide i suoi</strong>.</p>
+            <ul class="chapter__list">
+              <li class="text-body"><strong class="text-body-medium">Prima</strong> — 7 passaggi obbligatori prima del QR.</li>
+              <li class="text-body"><strong class="text-body-medium">Ora</strong> — 3, e nulla di privato lascia il telefono finché entrambi non sono d’accordo.</li>
+            </ul>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/askbefore/old-new-flow.png" alt="Vecchio e nuovo flusso" width="1041" height="542" loading="lazy" />
+            <figcaption class="text-body chapter__caption">05 · Vecchio e nuovo flusso, fianco a fianco.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="handoff" aria-labelledby="handoff-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="handoff-title">[ HANDOFF ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Ogni task ha una sezione, ogni sezione ha una specifica.</h3>
+            <p class="text-body">Ksenia ha trasformato il flusso in task ClickUp e ha collegato ClickUp a Figma tramite <strong class="text-body-medium">MCP</strong>, così ogni task ha la sua sezione con una nota: requisiti e cosa fare nel design. Abbiamo rivisto <strong class="text-body-medium">insieme ogni specifica</strong>. Poi <strong class="text-body-medium">ho assemblato le schermate</strong> dentro quelle sezioni.</p>
+            <ul class="chapter__list">
+              <li class="text-body"><strong class="text-body-medium">Ksenia</strong> — primo flusso, struttura ClickUp, layout dei task in Figma.</li>
+              <li class="text-body"><strong class="text-body-medium">Insieme</strong> — sprint, rifinitura del flusso, revisione delle specifiche.</li>
+              <li class="text-body"><strong class="text-body-medium">Io</strong> — schermate, stati e componenti.</li>
+            </ul>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/askbefore/clickup-tasks.png" alt="Elenco dei task in ClickUp" width="1041" height="493" loading="lazy" />
+            <figcaption class="text-body chapter__caption">06 · Task ClickUp, ognuno collegato alla sua sezione Figma via MCP.</figcaption>
+          </figure>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/askbefore/task-board.png" alt="Sezioni dei task in Figma" width="1041" height="1472" loading="lazy" />
+            <figcaption class="text-body chapter__caption">07 · Sezioni dei task: la nota con i requisiti e, accanto, le schermate.</figcaption>
+          </figure>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/askbefore/clickup-spec.png" alt="Parte della specifica tecnica in ClickUp" width="1041" height="784" loading="lazy" />
+            <figcaption class="text-body chapter__caption">08 · Parte della specifica tecnica: protezione dagli screenshot, crittografia, accesso lato server.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="showcase" aria-labelledby="flow-01-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="flow-01-title">[ IL FLUSSO · 01 ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Invito: dall’invito ai risultati del partner.</h3>
+            <p class="text-body">Il percorso del destinatario, come lo abbiamo specificato con Ksenia in T-24 – T-29. Ho assemblato ogni stato: accettare senza registrazione, collegare la cartella a un’email, inserire la chiave e vedere il risultato del partner.</p>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/askbefore/flow-invitation.png" alt="Schermate del flusso di invito" width="1041" height="1164" loading="lazy" />
+          </figure>
+        </section>
+
+        <section class="chapter" aria-labelledby="flow-02-title" data-toc-section="showcase">
+          <h2 class="text-label chapter__label" id="flow-02-title">[ IL FLUSSO · 02 ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Editor della cartella e cartelle a pagamento: dalla bozza al QR.</h3>
+            <p class="text-body">Il lato del mittente: scegliere quali test vedere dal partner, una cartella non pagata che sembra come le altre, e un pagamento che non fa mai perdere la cartella — anche quando fallisce.</p>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/askbefore/flow-folder-editor.png" alt="Schermate dell’editor della cartella e delle cartelle a pagamento" width="1041" height="1144" loading="lazy" />
+          </figure>
+        </section>
+
+        <section class="chapter" aria-labelledby="flow-03-title" data-toc-section="showcase">
+          <h2 class="text-label chapter__label" id="flow-03-title">[ IL FLUSSO · 03 ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Filtri dell’aggregatore: il test giusto, la clinica giusta.</h3>
+            <p class="text-body">Prima di uno scambio serve un test. Sulla mappa scegli i test che ti servono, poi restringi le cliniche con i filtri — velocità del risultato, tipo di campione, prelievo, prezzo, data e lingua. Ho assemblato i filtri dalle schermate PageMap: ognuno vive nel suo bottom sheet con Cancella e Applica.</p>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/askbefore/flow-filters.png" alt="Schermate dei filtri dell’aggregatore" width="1041" height="1124" loading="lazy" />
+          </figure>
+        </section>
+
+        <section class="chapter" id="takeaways" aria-labelledby="takeaways-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="takeaways-title">[ COSA HO IMPARATO ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Progettare da una specifica ha cambiato il mio modo di progettare.</h3>
+            <ul class="chapter__list">
+              <li class="text-body"><strong class="text-body-medium">La fiducia è un flusso, non una schermata</strong> — i risultati migliori sono arrivati togliendo passaggi, non rifinendoli.</li>
+              <li class="text-body"><strong class="text-body-medium">Nessun modello significa più verifiche</strong> — quando non c’è niente da copiare, ogni ipotesi deve essere confermata da una persona reale.</li>
+              <li class="text-body"><strong class="text-body-medium">La specifica è uno strumento di design</strong> — rivedere insieme i requisiti ha reso le schermate più veloci da costruire e più difficili da rompere.</li>
+            </ul>
+            <p class="text-body chapter__note">Questa è solo una parte del lavoro — il prodotto è sotto NDA. In una conversazione racconto volentieri di più: come siamo passati dallo sprint al flusso, come erano impostati task e specifiche, e come ho costruito le schermate. È stato un processo davvero interessante.</p>
+          </div>
+        </section>
+
+        <nav class="next-case" aria-label="Caso successivo">
+          <p class="text-label next-case__label">Caso successivo</p>
+          <p class="text-body-medium next-case__title">[01.1] Medical Courier App</p>
+          <a class="text-body-medium next-case__link" href="courier.html">Vedi il caso →</a>
+        </nav>
+      </div>
+    </main>
+
+    <footer class="footer footer--case">
+      <p class="text-body footer__copy">© 2026 Ainur Beisenova</p>
+      <a class="text-body footer__top" href="#top">Torna su ↑</a>
+    </footer>
+  </body>
+</html>

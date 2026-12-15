@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Memorisely — Ainur Beisenova</title>
+    <link rel="icon" href="../../assets/favicon.ico" sizes="any" />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="../../assets/icon-512.png" type="image/png" sizes="512x512" />
+    <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="../../css/tokens.css" />
+    <link rel="stylesheet" href="../../css/reset.css" />
+    <link rel="stylesheet" href="../../css/typography.css" />
+    <link rel="stylesheet" href="../../css/main.css" />
+    <script src="../../js/main.js" defer></script>
+  </head>
+  <body class="page">
+    <header class="header header--case">
+      <a class="header__brand" href="../index.html" aria-label="Ainur Beisenova — pagina iniziale">
+        <img class="header__logo" src="../../assets/images/logo-leaf.svg" alt="" width="40" height="40" />
+      </a>
+      <nav class="header__nav" aria-label="Principale">
+        <div class="dropdown" data-dropdown>
+          <button class="text-caption header__item dropdown__toggle" type="button" aria-expanded="false" aria-controls="menu-projects">Progetti <svg class="dropdown__chevron" viewBox="0 0 10 10" width="9" height="9" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" /></svg></button>
+          <div class="dropdown__panel dropdown__panel--projects" id="menu-projects">
+            <a class="dropdown__project" href="../cases/courier.html">
+              <video class="dropdown__thumb" src="../../assets/media/courier-cover.mp4" width="1676" height="1040" muted playsinline preload="metadata" aria-hidden="true"></video>
+              <span class="dropdown__info">
+                <span class="text-caption-medium">Medical Courier App</span>
+                <span class="text-caption dropdown__note">iOS · ricerca → UI kit · diploma</span>
+              </span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+            <a class="dropdown__project" href="../cases/memorisely.html">
+              <video class="dropdown__thumb" src="../../assets/media/memorisely-cover.mp4#t=0.2" width="1676" height="1040" muted playsinline preload="metadata" aria-hidden="true"></video>
+              <span class="dropdown__info">
+                <span class="text-caption-medium">Memorisely</span>
+                <span class="text-caption dropdown__note">Design system con AI · token · MCP</span>
+              </span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+            <a class="dropdown__project" href="../cases/askbefore.html">
+              <video class="dropdown__thumb dropdown__thumb--dim" src="../../assets/media/askbefore-cover.mp4" width="1676" height="1040" muted playsinline preload="metadata" aria-hidden="true"></video>
+              <span class="dropdown__info">
+                <span class="text-caption-medium">AskBefore</span>
+                <span class="text-caption dropdown__note">MedTech · Berlino · app mobile</span>
+              </span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+        <a class="text-caption header__item" href="../index.html#about">Chi sono</a>
+        <a class="text-caption header__item" href="https://drive.google.com/file/d/1SyczNdjin-9sSjA5vOsmXFpi9Eu_26DV/view?usp=sharing" target="_blank" rel="noopener">CV ↗</a>
+        <div class="dropdown" data-dropdown>
+          <button class="text-caption header__item dropdown__toggle" type="button" aria-expanded="false" aria-controls="menu-contact">Contatti <svg class="dropdown__chevron" viewBox="0 0 10 10" width="9" height="9" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" /></svg></button>
+          <div class="dropdown__panel dropdown__panel--contact" id="menu-contact">
+            <a class="dropdown__contact" href="https://t.me/product_designer_BA" target="_blank" rel="noopener">
+              <svg class="dropdown__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21 4L3 11l6 2 2 6 3-4 5 4 2-15z" /></svg>
+              <span class="text-caption">Telegram</span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+            <a class="dropdown__contact" href="https://www.linkedin.com/in/ainura-beisenova" target="_blank" rel="noopener">
+              <svg class="dropdown__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7" /></svg>
+              <span class="text-caption">LinkedIn</span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+            <a class="dropdown__contact" href="mailto:beisenova2702@gmail.com" data-copy-email>
+              <svg class="dropdown__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg>
+              <span class="text-caption">Email</span>
+              <span class="text-caption dropdown__hint">copia</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+      <nav class="header__lang" aria-label="Lingua">
+        <a class="text-caption header__lang-link" href="../../cases/memorisely.html" hreflang="en" lang="en">En</a>
+        <span class="text-caption" aria-hidden="true">/</span>
+        <a class="text-caption-bold header__lang-link" href="memorisely.html" hreflang="it" aria-current="page">It</a>
+      </nav>
+    </header>
+    <p class="text-caption toast" role="status" data-toast>Email copiata</p>
+
+    <main class="case">
+      <div class="case__hero">
+        <h1 class="text-display case__title">Imparare a costruire un design system con l’AI — token, componenti e Figma MCP, su un caso Spotify.</h1>
+
+        <dl class="case-meta">
+          <div>
+            <dt class="text-label case-meta__label">CORSO</dt>
+            <dd class="text-body case-meta__value">Memorisely · AI Design System Bootcamp</dd>
+          </div>
+          <div>
+            <dt class="text-label case-meta__label">RUOLO</dt>
+            <dd class="text-body case-meta__value">Product designer · studentessa</dd>
+          </div>
+          <div>
+            <dt class="text-label case-meta__label">DURATA</dt>
+            <dd class="text-body case-meta__value">4 settimane · nov – dic 2025</dd>
+          </div>
+          <div>
+            <dt class="text-label case-meta__label">STRUMENTI</dt>
+            <dd class="text-body case-meta__value">Figma · Custom GPT · Token Studio · Figma MCP</dd>
+          </div>
+        </dl>
+
+        <section class="chapter chapter--intro" aria-labelledby="about-title">
+          <h2 class="text-label chapter__label" id="about-title">[ IL PROGETTO ]</h2>
+          <div class="chapter__body">
+            <p class="text-body">Ho scelto questo bootcamp di proposito: volevo capire come l’AI entra nel lavoro reale su un design system — non generare schermate, ma scrivere prompt, fare l’audit di un’interfaccia, costruire token e spostarli tra Figma, JSON e codice con Figma MCP. Il caso di studio era l’app desktop di Spotify: costruire da zero le fondamenta del suo design system.</p>
+          </div>
+        </section>
+      </div>
+
+      <figure class="case__cover">
+        <video src="../../assets/media/memorisely-cover.mp4#t=0.2" width="1676" height="1040" muted loop playsinline preload="metadata" aria-hidden="true" data-hover-video></video>
+      </figure>
+
+      <aside class="case__aside">
+        <nav class="toc" aria-label="Contesto" data-toc>
+          <p class="text-body-bold toc__title">Contesto</p>
+          <ol class="toc__list">
+            <li><a class="text-body toc__link" href="#course">01  Il corso</a></li>
+            <li><a class="text-body toc__link" href="#week-1-learned">02  Sett. 1 · Imparato</a></li>
+            <li><a class="text-body toc__link" href="#week-1-built">03  Sett. 1 · Costruito</a></li>
+            <li><a class="text-body toc__link" href="#week-2">04  Sett. 2 · Componenti</a></li>
+            <li><a class="text-body toc__link" href="#week-3">05  Sett. 3 · MCP e codice</a></li>
+            <li><a class="text-body toc__link" href="#week-4">06  Sett. 4 · Figma Make</a></li>
+            <li><a class="text-body toc__link" href="#takeaways">07  Cosa ho imparato</a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <div class="case__content">
+        <ul class="case-stats">
+          <li class="case-stats__item">
+            <p class="text-label case-stats__label">PRIMITIVI</p>
+            <div>
+              <p class="text-stat">78</p>
+              <p class="text-body case-stats__text">token di colore e dimensione</p>
+            </div>
+          </li>
+          <li class="case-stats__item">
+            <p class="text-label case-stats__label">COLORI SEMANTICI</p>
+            <div>
+              <p class="text-stat">239</p>
+              <p class="text-body case-stats__text">nelle modalità Dark e Inverse</p>
+            </div>
+          </li>
+          <li class="case-stats__item">
+            <p class="text-label case-stats__label">TOKEN DI SPAZIATURA</p>
+            <div>
+              <p class="text-stat">34</p>
+              <p class="text-body case-stats__text">in tre densità</p>
+            </div>
+          </li>
+          <li class="case-stats__item">
+            <p class="text-label case-stats__label">COMPONENTI</p>
+            <div>
+              <p class="text-stat">10</p>
+              <p class="text-body case-stats__text">famiglie costruite sui token</p>
+            </div>
+          </li>
+        </ul>
+
+        <section class="chapter" id="course" aria-labelledby="course-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="course-title">[ IL CORSO ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Quattro settimane, un sistema, l’AI come copilota.</h3>
+            <p class="text-body">Ogni settimana partiva dalla precedente: fondamenta e token, una libreria di componenti, Figma MCP e codice, e infine la governance. Il prodotto di riferimento era l’app desktop di Spotify — navigazione, libreria, la barra Now Playing e la ricerca.</p>
+            <p class="text-body">Ho preso appunti in Notion — ogni modulo, con la teoria nelle mie parole — e ho fatto la pratica in Figma.</p>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/memorisely/course-structure.png" alt="Struttura del corso" width="1041" height="292" loading="lazy" />
+            <figcaption class="text-body chapter__caption">01 · Struttura del corso: quattro sprint settimanali sull’app desktop di Spotify.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="week-1-learned" aria-labelledby="week-1-learned-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="week-1-learned-title">[ SETTIMANA 1 · COSA HO IMPARATO ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Prima le parole: cos’è davvero un token.</h3>
+            <p class="text-body">Prima di costruire qualsiasi cosa dovevo capire la logica di un sistema. Le idee chiave della Settimana 1, come le ho annotate per me:</p>
+            <ul class="chapter__list">
+              <li class="text-body"><strong class="text-body-medium">Token primitivi</strong> — i valori grezzi, come ingredienti: colori hex, 8px, 16px. Primitivo = cos’è il valore</li>
+              <li class="text-body"><strong class="text-body-medium">Token semantici</strong> — valori con uno scopo, come ricette: color-text-primary, spacing-md. Semantico = a cosa serve</li>
+              <li class="text-body"><strong class="text-body-medium">Una sola scala</strong> — passi di 2px per la precisione, 4px per i componenti, 8px per gli spazi ampi — la stessa radice per spaziatura, raggio e dimensioni</li>
+              <li class="text-body"><strong class="text-body-medium">Stili di testo per ruolo</strong> — heading-display, heading-title, body-large — il nome dice dove vive lo stile nella UI</li>
+              <li class="text-body"><strong class="text-body-medium">Framework di prompting</strong> — dallo zero-shot ai prompt validatori; la struttura del prompt cambia la risposta</li>
+            </ul>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/memorisely/week1-theory.png" alt="Teoria della Settimana 1" width="1041" height="344" loading="lazy" />
+            <figcaption class="text-body chapter__caption">02 · Come si impilano i token — e come l’AI ha aiutato a generarli.</figcaption>
+          </figure>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/memorisely/prompting-frameworks.png" alt="Framework di prompting" width="1041" height="565" loading="lazy" />
+            <figcaption class="text-body chapter__caption">03 · Otto framework di prompting che ho praticato — dallo zero-shot al validatore.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="week-1-built" aria-labelledby="week-1-built-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="week-1-built-title">[ SETTIMANA 1 · COSA HO COSTRUITO ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Poi la pratica: Spotify, smontato pezzo per pezzo.</h3>
+            <p class="text-body">Ho iniziato con un inventario dell’interfaccia: screenshot di Spotify raggruppati in pattern ricorrenti. Con l’AI ho descritto ogni componente — proprietà, stati, dove si usa — e ho visto quante duplicazioni c’erano. Otto pulsanti separati sono diventati quattro set scalabili.</p>
+            <ul class="chapter__list">
+              <li class="text-body"><strong class="text-body-medium">Modalità Dark e Inverse</strong> — ogni colore semantico funziona in entrambe, così un componente cambia tema senza un solo override</li>
+            </ul>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/memorisely/week1-built.png" alt="Cosa ho costruito nella Settimana 1" width="1041" height="587" loading="lazy" />
+            <figcaption class="text-body chapter__caption">04 · Dall’inventario dell’interfaccia ai token: cosa ho costruito nella Settimana 1.</figcaption>
+          </figure>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/memorisely/week1-practice.png" alt="Pratica della Settimana 1" width="1041" height="1428" loading="lazy" />
+            <figcaption class="text-body chapter__caption">05 · La Settimana 1 in pratica: cluster manuali, rifinitura con AI, variabili e stili di testo — ognuno con cosa ho imparato.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="week-2" aria-labelledby="week-2-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="week-2-title">[ SETTIMANA 2 · LIBRERIA DI COMPONENTI ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Poi i componenti — ognuno legato ai token.</h3>
+            <p class="text-body">Ho ricostruito la UI principale di Spotify come componenti Figma: pulsanti, avatar, card, elementi di lista, la barra Now Playing, navigazione, campi di testo e di ricerca, tab. Ogni riempimento, bordo e spaziatura punta a un token semantico, così il componente funziona in Dark e Inverse. ChatGPT ha aiutato con nomi, varianti e prime linee guida — io le ho verificate e corrette.</p>
+            <ul class="chapter__list">
+              <li class="text-body">Rifinitura con AI — ChatGPT ha notato che InputPassword_Email mescola due concetti e ha suggerito di dividerlo</li>
+              <li class="text-body">Ritocchi ai token — bianchi traslucidi per hover e pressed, un accento viola più morbido in linea con Spotify</li>
+              <li class="text-body">Documentati — ogni componente elenca proprietà, uso e i token esatti che utilizza</li>
+            </ul>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/memorisely/week2-components.png" alt="Componenti della Settimana 2" width="1041" height="1630" loading="lazy" />
+            <figcaption class="text-body chapter__caption">06 · I componenti della Settimana 2: otto set su token semantici — da cui è assemblata la Home.</figcaption>
+          </figure>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/memorisely/week2-handoff.png" alt="Handoff della Settimana 2" width="1041" height="1520" loading="lazy" />
+            <figcaption class="text-body chapter__caption">07 · Note di handoff: ritocchi ai token e descrizioni dei componenti scritte per gli sviluppatori.</figcaption>
+          </figure>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/memorisely/home-screen.png" alt="Schermata Home" width="1041" height="731" loading="lazy" />
+            <figcaption class="text-body chapter__caption">08 · I componenti assemblati nella home di Spotify.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="week-3" aria-labelledby="week-3-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="week-3-title">[ SETTIMANA 3 · FIGMA MCP E CODICE ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Da Figma a React — tramite MCP.</h3>
+            <p class="text-body">Figma MCP (Model Context Protocol) collega un agente AI di programmazione a un file Figma. L’agente legge un component set, le sue proprietà e le variabili esatte legate a ogni livello — e costruisce lo stesso componente in codice. Il corso usava Cursor; io ho usato Claude Code: stesso flusso, agente diverso.</p>
+            <p class="text-body">Ho iniziato dal Button: 5 stili × 5 stati, solo Large. Tramite MCP l’agente ha letto ogni variante e ogni token — colori in Dark e Inverse, spaziature in Large, Medium e Small — e ha costruito i componenti React e un sito di documentazione: navigazione laterale, pannello delle proprietà, anteprima live, i token di ogni variante e il codice React da copiare.</p>
+            <p class="text-body">Poi ho lavorato come mostrava la lezione: micro-prompt brevi, una modifica alla volta. Aggiungere le taglie Medium e Small. Aggiungere Button icon come nuova pagina. Passare a Heroicons e spostare l’icona Play di 1px per l’equilibrio ottico. Aggiungere la proprietà Text e l’opzione Leading icon. Spostare i controlli in una colonna. Alla fine la documentazione copriva tutti i dieci componenti della libreria.</p>
+            <ul class="chapter__list">
+              <li class="text-body">Token, non valori — il CSS dei componenti usa solo variabili semantiche con gli stessi nomi di Figma, es. --color-background-brand-bold-default</li>
+              <li class="text-body">Set ampliati — il Button è passato da solo Large a Large, Medium (padding 24px) e Small (20px); le altezze vengono dalle modalità di spaziatura, 48 / 40 / 32</li>
+              <li class="text-body">Micro-prompt — una piccola modifica per prompt — un prompt lungo sovraccarica l’agente e rompe il layout</li>
+              <li class="text-body">Audit dal codice — costruirlo in codice ha rivelato problemi in Figma: il bordo Outline (#2A2A2A) è invisibile su #121212, l’hover di Secondary non cambia il riempimento</li>
+            </ul>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/memorisely/figma-mcp-code.png" alt="Figma → MCP → codice" width="1041" height="370" loading="lazy" />
+            <figcaption class="text-body chapter__caption">09 · Come Figma MCP trasforma un component set in React — e come un token vive nel design e nel codice.</figcaption>
+          </figure>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/memorisely/docs-button.png" alt="Screenshot · Documentazione · Button" width="1041" height="734" loading="lazy" />
+            <figcaption class="text-body chapter__caption">10 · Documentazione del Button: cambi stile, stato, taglia, testo e icona; i token si aggiornano a ogni variante.</figcaption>
+          </figure>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/memorisely/docs-now-playing.png" alt="Screenshot · Documentazione · Now playing" width="1041" height="734" loading="lazy" />
+            <figcaption class="text-body chapter__caption">11 · Dieci componenti documentati, dal Button a una Now playing bar funzionante.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="week-4" aria-labelledby="week-4-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="week-4-title">[ SETTIMANA 4 · FIGMA MAKE E GOVERNANCE ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Un link che tutto il team può aprire.</h3>
+            <p class="text-body">Un sito locale funziona solo sul mio computer. L’ultima settimana serviva a rendere il sistema condivisibile e a mantenerlo sano. Ho portato lo stesso progetto React in Figma Make — l’ambiente di Figma per eseguire codice — tramite GitHub: il progetto vive in un repository privato, Make lo clona, lo esegue e lo pubblica su un URL live.</p>
+            <p class="text-body">La governance è ciò che impedisce a un sistema di sfaldarsi quando ci lavorano più persone. Ho scritto le regole accanto al codice, così ogni nuova sessione — mia o di un agente — parte da lì: dov’è la fonte di verità, quali token sono ammessi, come sono strutturati un componente e la sua pagina di documentazione.</p>
+            <ul class="chapter__list">
+              <li class="text-body">GitHub come ponte — progetto locale → repository privato → Figma Make; una modifica successiva al codice arriva in Make dallo stesso repository</li>
+              <li class="text-body">Documentazione live — pubblicata da Figma Make, così designer, sviluppatori e product manager aprono la stessa pagina</li>
+              <li class="text-body">Regole scritte — solo token semantici nei componenti, nomi identici a Figma, ogni componente ha la sua cartella e la sua pagina di documentazione</li>
+            </ul>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/memorisely/code-github-make.png" alt="Codice → GitHub → Figma Make" width="1041" height="336" loading="lazy" />
+            <figcaption class="text-body chapter__caption">12 · Come il sistema passa dal codice a un link condiviso, e le regole che lo mantengono coerente.</figcaption>
+            <p class="chapter__links">
+              <a class="text-body chapter__link" href="https://cedar-gas-61047495.figma.site">Apri la documentazione live ↗</a>
+            </p>
+          </figure>
+          <div class="chapter__body chapter__body--continued">
+            <h3 class="text-h1 chapter__title">Poi il riordino: un unico starter kit.</h3>
+            <p class="text-body">L’ultimo compito era riunire tutto in un unico starter kit — il file che un team riceverebbe davvero. Le pagine del corso sono diventate un archivio; il sistema ha avuto una struttura chiara: Getting started, Foundations, poi una pagina per componente.</p>
+            <ul class="chapter__list">
+              <li class="text-body">Variabili con uno scopo — tutte le 351 hanno uno scope — un colore di sfondo si propone solo per i riempimenti, uno di testo solo per il testo — e la sintassi WEB uguale al codice React, es. var(--spacing-md)</li>
+              <li class="text-body">Primitivi nascosti — 78 valori grezzi sono nascosti dai selettori e dalla pubblicazione; i designer lavorano solo con token semantici</li>
+              <li class="text-body">Componenti sui token — un audit ha trovato valori grezzi in sei componenti; 149 sono stati collegati ai token corrispondenti e 55 valori fuori scala arrotondati alla scala (7 → 6, 10 → 8, 14 → 12, 35 → 32)</li>
+              <li class="text-body">Documentati — ogni component set ha una descrizione; i nomi poco chiari (Name, Name1, Name2) sono stati rinominati; le correzioni dell’audit del pulsante dal codice sono state applicate in Figma</li>
+            </ul>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/memorisely/starter-kit.png" alt="Starter kit" width="1041" height="411" loading="lazy" />
+            <figcaption class="text-body chapter__caption">13 · Lo starter kit: struttura del file e cosa ha cambiato il riordino.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="takeaways" aria-labelledby="takeaways-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="takeaways-title">[ COSA HO IMPARATO ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Cosa porto via dal bootcamp.</h3>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/memorisely/whole-path.png" alt="L’intero percorso" width="1041" height="195" loading="lazy" />
+          </figure>
+          <div class="chapter__body chapter__body--continued">
+            <ul class="chapter__list">
+              <li class="text-body">L’AI è una collaboratrice, non l’autrice — ChatGPT ha abbozzato proprietà, nomi e descrizioni; io ho verificato ogni valore sui token prima di inserirlo.</li>
+              <li class="text-body">La struttura prima delle schermate — primitivi, poi token semantici, poi componenti. La Home è stata l’ultimo passo, e il più rapido.</li>
+              <li class="text-body">Un nome ovunque — lo stesso token vive in Figma, in tokens.css e in React, così design e codice non possono divergere.</li>
+              <li class="text-body">La documentazione fa parte del componente — descrizioni in Figma per i designer, un sito live e tabelle di handoff per gli sviluppatori.</li>
+              <li class="text-body">Prossimo passo — costruire in Figma le taglie Medium e Small del pulsante come nel codice, e tenere i due lati allineati con MCP.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="chapter" id="certificate" aria-labelledby="certificate-title" data-toc-section="takeaways">
+          <h2 class="text-label chapter__label" id="certificate-title">[ CERTIFICATO ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Bootcamp completato.</h3>
+            <p class="text-body">Quattro settimane con Memorisely: fondamenta e token, componenti base, documentazione in codice con Figma MCP e un sistema pubblicato in Figma Make. Il certificato conferma l’intero bootcamp AI Design Systems.</p>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/memorisely/certificate.png" alt="Certificato" width="1041" height="746" loading="lazy" />
+            <figcaption class="text-body chapter__caption">14 · Certificato di completamento — bootcamp AI Design System di Memorisely.</figcaption>
+          </figure>
+        </section>
+
+        <nav class="next-case" aria-label="Caso successivo">
+          <p class="text-label next-case__label">Caso successivo</p>
+          <p class="text-body-medium next-case__title">[01.3] AskBefore</p>
+          <a class="text-body-medium next-case__link" href="askbefore.html">Vedi il caso →</a>
+        </nav>
+      </div>
+    </main>
+
+    <footer class="footer footer--case">
+      <p class="text-body footer__copy">© 2026 Ainur Beisenova</p>
+      <a class="text-body footer__top" href="#top">Torna su ↑</a>
+    </footer>
+  </body>
+</html>

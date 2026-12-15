@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Medical Courier App — Ainur Beisenova</title>
+    <link rel="icon" href="../../assets/favicon.ico" sizes="any" />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="../../assets/icon-512.png" type="image/png" sizes="512x512" />
+    <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="../../css/tokens.css" />
+    <link rel="stylesheet" href="../../css/reset.css" />
+    <link rel="stylesheet" href="../../css/typography.css" />
+    <link rel="stylesheet" href="../../css/main.css" />
+    <script src="../../js/main.js" defer></script>
+  </head>
+  <body class="page">
+    <header class="header header--case">
+      <a class="header__brand" href="../index.html" aria-label="Ainur Beisenova — pagina iniziale">
+        <img class="header__logo" src="../../assets/images/logo-leaf.svg" alt="" width="40" height="40" />
+      </a>
+      <nav class="header__nav" aria-label="Principale">
+        <div class="dropdown" data-dropdown>
+          <button class="text-caption header__item dropdown__toggle" type="button" aria-expanded="false" aria-controls="menu-projects">Progetti <svg class="dropdown__chevron" viewBox="0 0 10 10" width="9" height="9" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" /></svg></button>
+          <div class="dropdown__panel dropdown__panel--projects" id="menu-projects">
+            <a class="dropdown__project" href="../cases/courier.html">
+              <video class="dropdown__thumb" src="../../assets/media/courier-cover.mp4" width="1676" height="1040" muted playsinline preload="metadata" aria-hidden="true"></video>
+              <span class="dropdown__info">
+                <span class="text-caption-medium">Medical Courier App</span>
+                <span class="text-caption dropdown__note">iOS · ricerca → UI kit · diploma</span>
+              </span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+            <a class="dropdown__project" href="../cases/memorisely.html">
+              <video class="dropdown__thumb" src="../../assets/media/memorisely-cover.mp4#t=0.2" width="1676" height="1040" muted playsinline preload="metadata" aria-hidden="true"></video>
+              <span class="dropdown__info">
+                <span class="text-caption-medium">Memorisely</span>
+                <span class="text-caption dropdown__note">Design system con AI · token · MCP</span>
+              </span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+            <a class="dropdown__project" href="../cases/askbefore.html">
+              <video class="dropdown__thumb dropdown__thumb--dim" src="../../assets/media/askbefore-cover.mp4" width="1676" height="1040" muted playsinline preload="metadata" aria-hidden="true"></video>
+              <span class="dropdown__info">
+                <span class="text-caption-medium">AskBefore</span>
+                <span class="text-caption dropdown__note">MedTech · Berlino · app mobile</span>
+              </span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+        <a class="text-caption header__item" href="../index.html#about">Chi sono</a>
+        <a class="text-caption header__item" href="https://drive.google.com/file/d/1SyczNdjin-9sSjA5vOsmXFpi9Eu_26DV/view?usp=sharing" target="_blank" rel="noopener">CV ↗</a>
+        <div class="dropdown" data-dropdown>
+          <button class="text-caption header__item dropdown__toggle" type="button" aria-expanded="false" aria-controls="menu-contact">Contatti <svg class="dropdown__chevron" viewBox="0 0 10 10" width="9" height="9" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" /></svg></button>
+          <div class="dropdown__panel dropdown__panel--contact" id="menu-contact">
+            <a class="dropdown__contact" href="https://t.me/product_designer_BA" target="_blank" rel="noopener">
+              <svg class="dropdown__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21 4L3 11l6 2 2 6 3-4 5 4 2-15z" /></svg>
+              <span class="text-caption">Telegram</span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+            <a class="dropdown__contact" href="https://www.linkedin.com/in/ainura-beisenova" target="_blank" rel="noopener">
+              <svg class="dropdown__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7" /></svg>
+              <span class="text-caption">LinkedIn</span>
+              <span class="text-caption dropdown__hint" aria-hidden="true">↗</span>
+            </a>
+            <a class="dropdown__contact" href="mailto:beisenova2702@gmail.com" data-copy-email>
+              <svg class="dropdown__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg>
+              <span class="text-caption">Email</span>
+              <span class="text-caption dropdown__hint">copia</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+      <nav class="header__lang" aria-label="Lingua">
+        <a class="text-caption header__lang-link" href="../../cases/courier.html" hreflang="en" lang="en">En</a>
+        <span class="text-caption" aria-hidden="true">/</span>
+        <a class="text-caption-bold header__lang-link" href="courier.html" hreflang="it" aria-current="page">It</a>
+      </nav>
+    </header>
+    <p class="text-caption toast" role="status" data-toast>Email copiata</p>
+
+    <main class="case">
+      <div class="case__hero">
+        <h1 class="text-display case__title">Progettare un’app di consegna per corrieri medici — dove contano ogni minuto e ogni grado.</h1>
+
+        <dl class="case-meta">
+          <div>
+            <dt class="text-label case-meta__label">PRODOTTO</dt>
+            <dd class="text-body case-meta__value">Medical Courier App · Diploma</dd>
+          </div>
+          <div>
+            <dt class="text-label case-meta__label">RUOLO</dt>
+            <dd class="text-body case-meta__value">Product designer<br />con un mentor senior</dd>
+          </div>
+          <div>
+            <dt class="text-label case-meta__label">TEMPI</dt>
+            <dd class="text-body case-meta__value">4 mesi · apr – ago 2025</dd>
+          </div>
+          <div>
+            <dt class="text-label case-meta__label">PIATTAFORMA</dt>
+            <dd class="text-body case-meta__value">iOS · 390 × 844</dd>
+          </div>
+        </dl>
+
+        <section class="chapter chapter--intro" aria-labelledby="about-title">
+          <h2 class="text-label chapter__label" id="about-title">[ IL PROGETTO ]</h2>
+          <div class="chapter__body">
+            <p class="text-body">Un progetto pratico di 4 mesi seguito da un mentor senior. I corrieri trasportano farmaci sensibili alla temperatura tra farmacie e pazienti. Ho percorso da sola l’intero ciclo — ricerca, esigenze di business, logica del sistema, flussi e UI — per costruire il concept MVP di un servizio di consegna farmaci.</p>
+          </div>
+        </section>
+      </div>
+
+      <figure class="case__cover">
+        <video src="../../assets/media/courier-cover.mp4" width="1676" height="1040" muted loop playsinline preload="metadata" aria-hidden="true" data-hover-video></video>
+      </figure>
+
+      <aside class="case__aside">
+        <nav class="toc" aria-label="Contesto" data-toc>
+          <p class="text-body-bold toc__title">Contesto</p>
+          <ol class="toc__list">
+            <li><a class="text-body toc__link" href="#background">01  Contesto</a></li>
+            <li><a class="text-body toc__link" href="#business-needs">02  Esigenze di business</a></li>
+            <li><a class="text-body toc__link" href="#cjm-hmw">03  CJM e HMW</a></li>
+            <li><a class="text-body toc__link" href="#flows-stories">04  Flussi e storie</a></li>
+            <li><a class="text-body toc__link" href="#system">05  Sistema</a></li>
+            <li><a class="text-body toc__link" href="#interaction-map">06  Mappa delle interazioni</a></li>
+            <li><a class="text-body toc__link" href="#bpmn">07  BPMN</a></li>
+            <li><a class="text-body toc__link" href="#interface">08  Interfaccia</a></li>
+            <li><a class="text-body toc__link" href="#design-system">09  Design system</a></li>
+            <li><a class="text-body toc__link" href="#takeaways">10  Cosa ho imparato</a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <div class="case__content">
+        <ul class="case-stats">
+          <li class="case-stats__item">
+            <p class="text-label case-stats__label">[ 01 ]</p>
+            <div>
+              <p class="text-stat">9</p>
+              <p class="text-body case-stats__text">fasi dai dati alla UI</p>
+            </div>
+          </li>
+          <li class="case-stats__item">
+            <p class="text-label case-stats__label">[ 02 ]</p>
+            <div>
+              <p class="text-stat">8</p>
+              <p class="text-body case-stats__text">entità del sistema</p>
+            </div>
+          </li>
+          <li class="case-stats__item">
+            <p class="text-label case-stats__label">[ 03 ]</p>
+            <div>
+              <p class="text-stat">3</p>
+              <p class="text-body case-stats__text">attori nel BPMN</p>
+            </div>
+          </li>
+          <li class="case-stats__item">
+            <p class="text-label case-stats__label">[ 04 ]</p>
+            <div>
+              <p class="text-stat">5</p>
+              <p class="text-body case-stats__text">flussi UI progettati</p>
+            </div>
+          </li>
+        </ul>
+
+        <section class="chapter" id="background" aria-labelledby="background-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="background-title">[ CONTESTO ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Un farmaco non può aspettare, né scaldarsi.</h3>
+            <p class="text-body">La consegna dei farmaci coinvolge tre persone: un farmacista, un corriere e un paziente. Il business ha bisogno di <strong class="text-body-medium">controllo della temperatura</strong>, tracciamento e verifica dell’identità. I corrieri lottano con istruzioni poco chiare, fretta e strumenti mancanti.</p>
+            <p class="text-body"><strong class="text-body-medium">Non ho intervistato corrieri reali</strong>. Ho simulato interviste con gli stakeholder e fatto desk research: flussi di lavoro dei corrieri, problemi del settore e recensioni di chi lavora nella logistica.</p>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/courier/data-gathering.png" alt="Simulazione stakeholder · 4 scenari" width="1041" height="389" loading="lazy" />
+            <figcaption class="text-body chapter__caption">01 · Simulazione stakeholder: cosa ha spinto l’azienda a investire, di cosa ha bisogno e come risolverlo.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="business-needs" aria-labelledby="business-needs-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="business-needs-title">[ ESIGENZE DI BUSINESS ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Prima di tutto, ciò che il business non può sbagliare.</h3>
+            <p class="text-body">Dopo aver mappato stakeholder e vincoli, ho elencato le esigenze a cui ogni funzione doveva rispondere.</p>
+            <ul class="chapter__list">
+              <li class="text-body"><strong class="text-body-medium">Catena del freddo</strong> — ridurre i rischi di consegna e conservazione dei farmaci sensibili alla temperatura</li>
+              <li class="text-body"><strong class="text-body-medium">Carico di picco</strong> — consegne stabili e veloci nei picchi stagionali</li>
+              <li class="text-body"><strong class="text-body-medium">Sicurezza del corriere</strong> — meno imprevisti su strada</li>
+              <li class="text-body"><strong class="text-body-medium">Controllo qualità</strong> — comunicazione affidabile in ogni fase della consegna</li>
+              <li class="text-body"><strong class="text-body-medium">Monitoraggio</strong> — tecnologie di tracciamento della temperatura per le normative</li>
+            </ul>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/courier/business-needs.png" alt="Esigenze di business" width="1041" height="338" loading="lazy" />
+            <figcaption class="text-body chapter__caption">02 · Esigenze di business e l’analisi che le sostiene.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="cjm-hmw" aria-labelledby="cjm-hmw-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="cjm-hmw-title">[ CJM &amp; HMW ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Il percorso ha mostrato dove i corrieri perdono tempo — e pazienza.</h3>
+            <p class="text-body">Ho mappato ogni passo dal lato del corriere e del destinatario: azioni, emozioni, punti critici e opportunità. Poi ho trasformato i punti critici in domande <strong class="text-body-medium">“Come potremmo…”</strong>.</p>
+            <ul class="chapter__list">
+              <li class="text-body"><strong class="text-body-medium">Priorità</strong> — percorsi chiari, salvataggio offline e feedback rapidi</li>
+            </ul>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/courier/cjm.png" alt="Customer journey map" width="1041" height="788" loading="lazy" />
+            <figcaption class="text-body chapter__caption">03 · Customer journey map: fasi, emozioni, punti critici e opportunità.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="flows-stories" aria-labelledby="flows-stories-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="flows-stories-title">[ FLUSSI &amp; STORIE ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">“Come corriere, voglio… così che…”</h3>
+            <p class="text-body">Ho mappato il percorso del corriere in <strong class="text-body-medium">13 passi</strong>, dalla registrazione al feedback. Per ogni passo ho scritto una storia “Come corriere, voglio… così che…”, ho elencato gli <strong class="text-body-medium">ostacoli</strong> che lo fermano e i <strong class="text-body-medium">driver</strong> — le idee che li rimuovono — e il valore per il business. I driver sono poi <strong class="text-body-medium">diventati funzioni</strong> nel flusso e nella UI.</p>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/courier/user-flow.png" alt="User flow" width="1041" height="2000" loading="lazy" />
+            <figcaption class="text-body chapter__caption">04 · User flow per accesso, accettazione del task, consegna e reso.</figcaption>
+          </figure>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/courier/user-stories.png" alt="User stories" width="1041" height="1955" loading="lazy" />
+            <figcaption class="text-body chapter__caption">05 · User story map: 13 passi del percorso del corriere — storia, ostacoli, driver e valore per il business.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="system" aria-labelledby="system-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="system-title">[ SISTEMA ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Prima delle schermate, ho progettato il sistema.</h3>
+            <p class="text-body">Per rendere il prodotto scalabile per corrieri, logistici, clienti e amministratori, ho definito le entità principali, i loro attributi e le relazioni tra loro.</p>
+            <ul class="chapter__list">
+              <li class="text-body"><strong class="text-body-medium">Entità</strong> — Corriere, Ordine, Turno, Reso, Incidente, Materiali, Premi, Notifiche</li>
+              <li class="text-body"><strong class="text-body-medium">Relazioni</strong> — un corriere esegue ordini, partecipa ai turni, segnala incidenti, usa materiali e riceve premi; un ordine può finire in un reso</li>
+            </ul>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/courier/entities.png" alt="Entità e attributi" width="1041" height="1951" loading="lazy" />
+            <figcaption class="text-body chapter__caption">06 · Entità e attributi: 7 entità, i loro attributi, i valori possibili e le relazioni.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="interaction-map" aria-labelledby="interaction-map-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="interaction-map-title">[ MAPPA DELLE INTERAZIONI ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Cosa vede il corriere e cosa può fare.</h3>
+            <p class="text-body">Per ogni schermata — dall’accesso alla chiusura — ho separato ciò che il corriere vede da ciò che può fare. Così è emerso dove l’interfaccia doveva farsi da parte.</p>
+            <ul class="chapter__list">
+              <li class="text-body"><strong class="text-body-medium">Testo minimo</strong> — i corrieri hanno fretta e sono in movimento</li>
+              <li class="text-body"><strong class="text-body-medium">Un tocco</strong> — chiamare, scansionare e confermare sono sempre a portata</li>
+              <li class="text-body"><strong class="text-body-medium">Urgenza</strong> — urgenza e percorso si vedono a colpo d’occhio</li>
+              <li class="text-body"><strong class="text-body-medium">Scenari pronti</strong> — “cliente assente”, “indirizzo errato” — da scegliere e inviare al volo</li>
+            </ul>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/courier/interaction-map.png" alt="Interazione corriere–interfaccia" width="1041" height="3404" loading="lazy" />
+            <figcaption class="text-body chapter__caption">07 · Mappa delle interazioni: 14 schermate — cosa vede il corriere e cosa può fare.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="bpmn" aria-labelledby="bpmn-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="bpmn-title">[ BPMN ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">L’intero processo in un solo diagramma — compreso ciò che va storto.</h3>
+            <p class="text-body">Un diagramma BPMN con <strong class="text-body-medium">tre attori</strong> — centro logistico, corriere e destinatario — dall’assegnazione dell’ordine al pagamento e al feedback. Copre <strong class="text-body-medium">anche i problemi</strong>: batteria scarica, tentativo fallito, errori GPS e pagamenti non riusciti.</p>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/courier/bpmn.png" alt="BPMN" width="1041" height="1281" loading="lazy" />
+            <figcaption class="text-body chapter__caption">08 · Processo di consegna completo con scenari alternativi.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="interface" aria-labelledby="interface-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="interface-title">[ INTERFACCIA ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Pensata per una mano sola, una borsa termica e zero tempo.</h3>
+            <p class="text-body">La UI segue la ricerca: azioni grandi, testi brevi, stati chiari e istruzioni proprio dove servono.</p>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/courier/flow-onboarding.png" alt="Schermate · Onboarding" width="1041" height="1142" loading="lazy" />
+            <figcaption class="text-body chapter__caption">09 · Onboarding: dalla registrazione ai primi ordini nella home.</figcaption>
+          </figure>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/courier/flow-vehicle.png" alt="Schermate · Mezzo e patente" width="1041" height="561" loading="lazy" />
+            <figcaption class="text-body chapter__caption">10 · Scelta del mezzo e caricamento della patente.</figcaption>
+          </figure>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/courier/flow-thermal-bag.png" alt="Schermate · Borsa termica" width="1041" height="561" loading="lazy" />
+            <figcaption class="text-body chapter__caption">11 · Come usare la borsa termica — un breve corso prima della prima consegna.</figcaption>
+          </figure>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/courier/flow-order.png" alt="Schermate · Ordine e consegna" width="1041" height="1121" loading="lazy" />
+            <figcaption class="text-body chapter__caption">12 · Dal nuovo ordine alla consegna: scansioni QR, temperatura, firma e pagamento.</figcaption>
+          </figure>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/courier/flow-profile.png" alt="Schermate · Profilo" width="1041" height="561" loading="lazy" />
+            <figcaption class="text-body chapter__caption">13 · Profilo: valutazione, guadagni, statistiche e storico dei viaggi.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="design-system" aria-labelledby="design-system-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="design-system-title">[ DESIGN SYSTEM ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Un piccolo sistema, fatto a mano.</h3>
+            <p class="text-body">Era un progetto di diploma, quindi l’UI kit è rimasto volutamente piccolo. L’ho impostato con le variabili di Figma: colori di sfondo, testo, bordi e stati come token, così ogni schermata attinge alla stessa fonte. Ho scritto anche regole semplici per le icone — una griglia, uno spessore di tratto, distanza fissa dal testo — così le schermate restano coerenti senza sforzo.</p>
+            <ul class="chapter__list">
+              <li class="text-body"><strong class="text-body-medium">Token</strong> — colori di sfondo, testo, bordi e stati come variabili, non fissati a mano</li>
+              <li class="text-body"><strong class="text-body-medium">Tipografia</strong> — una scala breve: titoli, testo, didascalie</li>
+              <li class="text-body"><strong class="text-body-medium">Icone</strong> — una griglia, un tratto, distanza chiara dal testo</li>
+              <li class="text-body"><strong class="text-body-medium">Componenti</strong> — pulsanti, campi, schede, tab bar, data e ora, notifiche</li>
+            </ul>
+          </div>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/courier/ui-kit.png" alt="UI kit" width="1041" height="1142" loading="lazy" />
+          </figure>
+          <figure class="chapter__figure">
+            <img src="../../assets/images/cases/courier/system-in-use.png" alt="Schermate · Il sistema in uso" width="1041" height="561" loading="lazy" />
+            <figcaption class="text-body chapter__caption">14 · Token, tipografia, icone e componenti — e come si uniscono nelle schermate.</figcaption>
+          </figure>
+        </section>
+
+        <section class="chapter" id="takeaways" aria-labelledby="takeaways-title" data-toc-section>
+          <h2 class="text-label chapter__label" id="takeaways-title">[ COSA HO IMPARATO ]</h2>
+          <div class="chapter__body">
+            <h3 class="text-h1 chapter__title">Cosa mi ha insegnato un anno di studio.</h3>
+            <ul class="chapter__list">
+              <li class="text-body"><strong class="text-body-medium">Prima il sistema</strong> — la schermata è l’ultimo passo, non il primo. Per progettarla bene sono passata per ricerca, CJM, user flow, user story, entità e BPMN</li>
+              <li class="text-body"><strong class="text-body-medium">Il perché prima del come</strong> — la lezione più importante: capire perché serve ogni passo, e solo dopo progettarlo</li>
+              <li class="text-body"><strong class="text-body-medium">I casi limite sono il prodotto</strong> — un destinatario assente o la batteria scarica sono la normalità per un corriere</li>
+              <li class="text-body"><strong class="text-body-medium">Prossimo passo</strong> — test di usabilità con corrieri veri durante turni reali</li>
+            </ul>
+            <p class="text-body chapter__closing">È stato il mio progetto di diploma per il “Corso completo di Product UX/UI Design” di Dessst — 131 ore accademiche da maggio 2024 ad agosto 2025, ideato e seguito da N. Tarasova. Impegnativo e davvero illuminante: l’ho concluso con un certificato.</p>
+            <p class="chapter__links">
+              <a class="text-body chapter__link" href="https://app.dessst.ru/studentCertificates/U5Tcv7yLCq8DYQqu.pdf">Vedi il certificato ↗</a>
+              <a class="text-body chapter__link" href="https://www.figma.com/design/O1KFNJ1O2T4gyypLvOr5YF/Medical-Courier-App">Il processo completo in Figma ↗</a>
+            </p>
+          </div>
+        </section>
+
+        <nav class="next-case" aria-label="Caso successivo">
+          <p class="text-label next-case__label">Caso successivo</p>
+          <p class="text-body-medium next-case__title">[01.2] Memorisely</p>
+          <a class="text-body-medium next-case__link" href="memorisely.html">Vedi il caso →</a>
+        </nav>
+      </div>
+    </main>
+
+    <footer class="footer footer--case">
+      <p class="text-body footer__copy">© 2026 Ainur Beisenova</p>
+      <a class="text-body footer__top" href="#top">Torna su ↑</a>
+    </footer>
+  </body>
+</html>

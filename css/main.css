@@ -114,15 +114,30 @@
   background: var(--color-control);
 }
 
+/* Переключатель языка: текущий язык жирный (класс шкалы bold + aria-current),
+   второй приглушён и темнеет при наведении. */
 .header__lang {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
   grid-column: -2;
   grid-row: 1;
   justify-self: end;
   color: var(--color-muted);
 }
 
+.header__lang-link {
+  border-radius: 4px;
+}
+
+.header__lang-link:hover,
+.header__lang-link[aria-current="page"] {
+  color: var(--color-text);
+}
+
 .header__brand:focus-visible,
-.header__item:focus-visible {
+.header__item:focus-visible,
+.header__lang-link:focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 2px;
 }
@@ -130,6 +145,10 @@
 @media (prefers-reduced-motion: no-preference) {
   .header__item {
     transition: background-color 0.25s ease;
+  }
+
+  .header__lang-link {
+    transition: color 0.25s ease;
   }
 }
 
@@ -971,7 +990,7 @@
   grid-template-rows: subgrid;
   row-gap: 0;
   align-content: start;
-  min-height: 176px;
+  min-height: 180px;
   padding: 20px;
   background: var(--color-surface-sunken);
 }
@@ -982,11 +1001,11 @@
 }
 
 .case-stats__label {
-  margin-bottom: var(--space-3);
+  margin-bottom: 31px; /* Figma: метка → цифра */
 }
 
 .case-stats__text {
-  margin-top: 6px;
+  margin-top: 4px;
 }
 
 /* chapter: раздел кейса — метка слева, текст справа, картинки на всю ширину */
@@ -1208,12 +1227,18 @@
     margin-right: auto;
   }
 
+  /* 8px вместо 12px по бокам пункта: итальянское меню (Progetti, Chi sono,
+     Contatti) иначе не помещается в 375px */
   .header__nav {
     display: flex;
     order: 1;
     width: 100%;
     gap: 0;
-    margin-inline: -12px;
+    margin-inline: -8px;
+  }
+
+  .header__item {
+    padding-inline: 8px;
   }
 
   /* Панели на всю ширину шапки: dropdown не должен быть контейнером для панели
