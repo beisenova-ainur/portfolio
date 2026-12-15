@@ -80,6 +80,22 @@
   justify-self: start;
 }
 
+/* На страницах кейсов шапка стоит на сетке кейса (--case-columns): текст «Projects»
+   по линии колонки текста (как «AskBefore is a map…»), остальные пункты подряд.
+   Меню на колонках 2–3; первая дорожка = 2-я колонка кейса + gutter,
+   321 / 1025 — её доля от колонок 2 и 3 (321fr и 704fr в токене).
+   Если места мало, дорожка сжимается и меню уходит влево, не наезжая на «En / It». */
+.header--case {
+  grid-template-columns: var(--case-columns);
+}
+
+.header--case .header__nav {
+  grid-column: 2 / -1;
+  grid-template-columns:
+    minmax(0, calc((100% + var(--header-lang-space) - var(--grid-gutter)) * 321 / 1025 + var(--grid-gutter) - 18px))
+    repeat(4, max-content);
+}
+
 .header__item {
   display: flex;
   align-items: center;
