@@ -50,11 +50,12 @@
   justify-self: start;
 }
 
-/* Меню на колонках 2–5: текст «Projects» по линии 4-й колонки, «Contact» — 5-й.
+/* Меню на колонках 2–5: текст первого пункта («About») по линии 4-й колонки,
+   остальные пункты подряд с одинаковыми промежутками.
    --header-lang-space — место справа под «En / It», меню туда не заходит;
    ширина колонки считается от ширины меню плюс это место.
    12px — внутренний отступ пункта: по линии стоит текст, а не подложка.
-   Если места мало, сначала сжимается левая дорожка, потом Contact сдвигается влево. */
+   Если места мало, сжимается левая дорожка и меню уходит влево. */
 .header__nav {
   --header-lang-space: 80px;
   --header-col: calc((100% + var(--header-lang-space) - 3 * var(--grid-gutter)) / 4);
@@ -63,9 +64,7 @@
   grid-row: 1;
   grid-template-columns:
     minmax(0, calc(2 * var(--header-col) + 2 * var(--grid-gutter) - 18px))
-    repeat(3, max-content)
-    minmax(0, 1fr)
-    minmax(max-content, calc(var(--header-col) + 12px - var(--header-lang-space)));
+    repeat(4, max-content);
   align-items: center;
   column-gap: 6px;
   margin-right: var(--header-lang-space);
@@ -80,7 +79,7 @@
   justify-self: start;
 }
 
-/* На страницах кейсов шапка стоит на сетке кейса (--case-columns): текст «Projects»
+/* На страницах кейсов шапка стоит на сетке кейса (--case-columns): текст первого пункта
    по линии колонки текста (как «AskBefore is a map…»), остальные пункты подряд.
    Меню на колонках 2–3; первая дорожка = 2-я колонка кейса + gutter,
    321 / 1025 — её доля от колонок 2 и 3 (321fr и 704fr в токене).
@@ -1244,10 +1243,13 @@
 
   /* 8px вместо 12px по бокам пункта: итальянское меню (Progetti, Chi sono,
      Contatti) иначе не помещается в 375px */
+  /* Пункты растянуты на всю ширину: первый по левому краю, последний по правому,
+     промежутки между ними одинаковые */
   .header__nav {
     display: flex;
+    justify-content: space-between;
     order: 1;
-    width: 100%;
+    width: calc(100% + 16px);
     gap: 0;
     margin-inline: -8px;
   }
