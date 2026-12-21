@@ -149,3 +149,43 @@
     });
   });
 })();
+
+// Согласие на аналитику (Microsoft Clarity, Consent API v2).
+// Пока посетитель не ответил, Clarity не ставит cookie. Ответ хранится в localStorage,
+// полоса показывается один раз. Без JS полоса остаётся скрытой, cookie не ставятся.
+(function initConsent() {
+  const bar = document.querySelector("[data-consent]");
+  const KEY = "analytics-consent";
+
+  function tellClarity(choice) {
+    if (typeof window.clarity !== "function") return;
+    window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: choice });
+  }
+
+  let saved = null;
+  try {
+    saved = localStorage.getItem(KEY);
+  } catch (error) {
+    saved = null;
+  }
+
+  if (saved === "granted" || saved === "denied") {
+    tellClarity(saved);
+    return;
+  }
+  if (!bar) return;
+
+  bar.hidden = false;
+  bar.querySelectorAll("[data-consent-choice]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const choice = button.dataset.consentChoice;
+      try {
+        localStorage.setItem(KEY, choice);
+      } catch (error) {
+        // Без хранилища выбор действует только на этой странице.
+      }
+      tellClarity(choice);
+      bar.hidden = true;
+    });
+  });
+})();

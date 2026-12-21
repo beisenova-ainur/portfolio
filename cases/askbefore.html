@@ -13,6 +13,14 @@
     <link rel="stylesheet" href="../css/typography.css" />
     <link rel="stylesheet" href="../css/main.css" />
     <script src="../js/main.js" defer></script>
+    <!-- Microsoft Clarity: аналитика посещений. Cookie ставятся только после согласия (см. initConsent в js/main.js). -->
+    <script>
+      (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", "zwko9r6mbw");
+    </script>
   </head>
   <body class="page">
     <header class="header header--case">
@@ -319,5 +327,12 @@
       <p class="text-body footer__copy">© 2026 Ainur Beisenova</p>
       <a class="text-body footer__top" href="#top">Back to top ↑</a>
     </footer>
+    <div class="consent" data-consent hidden>
+      <p class="text-caption consent__text">This site uses analytics cookies (Microsoft Clarity) to see how visitors read it.</p>
+      <div class="consent__actions">
+        <button class="text-caption consent__button consent__button--primary" type="button" data-consent-choice="granted">Accept</button>
+        <button class="text-caption consent__button" type="button" data-consent-choice="denied">Decline</button>
+      </div>
+    </div>
   </body>
 </html>
